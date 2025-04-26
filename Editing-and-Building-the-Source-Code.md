@@ -20,13 +20,13 @@ On this page you'll learn how to set up the MicroOS project in your desired IDE 
 > Ensure the main branch is named ```master```
 2. Head over to the [Microsoft MakeCode Arcade](https://arcade.makecode.com/) website.
 3. Select ```import```
-> Without signing into github (Recommended)
+> Without signing into github
 4. Select ```Import URL...```
 5. Input your GitHub repository url.
 > [!IMPORTANT]
 > Ensure your GitHub repository is public.
 6. Select ```Go Ahead!```
-> With signing into github
+> With signing into github (Recommended)
 4. Select ```Your GitHub Repo...```
 5. Sign in with GitHub.
 6. Select your GitHub repository.
