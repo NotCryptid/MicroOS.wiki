@@ -1,5 +1,5 @@
 ### Introduction
-NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every MicroOS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
+NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
 
 The commands and their parameters are listed with a ```highlighted``` background, with a full version of their name written in **bold letters** right next to them.
 
