@@ -27,6 +27,14 @@ Basic logic mostly revolves around a singular command, ```IFB [action] [type] [v
 
 ```IFB end``` **If bracket end** - This command defines the end of the If Bracket, making any code after it be unaffected by the condition.
 
+Another type of command which falls under Basic Logic is ```LOP [amount/parameter]``` **Loop**. This command will repeat all the code inside its bracket the specified amount of times. The different parameters are described below.
+
+```LOP [number] **Loop** - This command is the beginning of the loop, you can set the number to either a number of your choice or ```inf``` if you want the loop to never end unless specified.
+
+```LOP EXT``` **Loop Exit** - This command escapes the loop its in, this is useful when using the ```LOP inf``` loop.
+
+```LOP end``` **Loop End** - This command closes off the loop, making all the code writen after it not be ran as part of the loop.
+
 ### Advanced Logic
 Work in progress
 ### Sprite Commands
