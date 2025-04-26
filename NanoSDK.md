@@ -3,15 +3,15 @@ NanoSDK is the software that allows you to create MicroOS applications locally u
 ### Basic Commands
 Basic commands are the bare bone features of NanoSDK, often required for the app to function.
 
-```DAN [name]``` **Define Application Name** Defines the application name listed in the library and title bar, has to be put in the first line.
+```DAN [name]``` **Define Application Name** - Defines the application name listed in the library and title bar, has to be put in the first line.
 
-```DAI [asset name]``` **Define Application Icon** Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
+```DAI [asset name]``` **Define Application Icon** - Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
 
-```ASM [name]``` **Application Submenu** Defines the application submenu, the uses of this command are explained in Advanced Logic. An app cannot function without the submenu being defined in the third line.
+```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in Advanced Logic. An app cannot function without the submenu being defined in the third line.
 
-```PRN [string]``` **Print** Displays a pop up window with the inputed string.
+```PRN [string]``` **Print** - Displays a pop up window with the inputed string.
 
-```END [error]``` **End** Force closes the application. An optional error message can be added.
+```END [error]``` **End** - Force closes the application. An optional error message can be added.
 ### Basic Logic
 Work in progress
 ### Advanced Logic
