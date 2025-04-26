@@ -17,7 +17,18 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 
 ```END [error]``` **End** - Force closes the application. An optional error message can be added.
 ### Basic Logic
-Work in progress
+Basic logic mostly revolves around a singular command, ```IFB [action] [type] [value] [aditional]``` **If Bracket**. This command has many sub commands called actions, which will be described below.
+
+```IFB var [variable name] [comparison type] [comparison value]``` **If Bracket Variable** - This command triggers the code found inside the if bracket if the specified condition is met. There are different comparison types which all do different things. There is ```eql``` for **equals**, this will trigger the code if the variable is equal to the specified value, this is the only comparison type that works with strings. There is ```mor``` for **more**, this will trigger the code if the variable is higher than the specified value. There is ```les``` for **less**, this will trigger the code if the variable is less than the specified value. There is ```moe``` for **more or equal**, this will trigger the code if the variable is equal or higher than the specified value. And at last there is ```loe``` for **less or equal**, this will trigger the code if the variable is equal or less than the specified value. 
+
+```IFB btn [button state] [button]``` **If Bracket Button** - This command will run the code inside the if bracket only if the set button condition is met. The button conditions include ```dwn``` for the button currently being held down and ```ndn``` for the button not currently being held down. The avaiable buttons are ```btna``` for the A button, ```btnb``` for the B button, ```dpdl``` for DPAD Left, ```dpdr``` for DPAD Right, ```dpdu``` for DPAD Up and ```dpdd``` for DPAD Down.
+
+```IFB spr [variable] [comparison type] [comparison value]``` **If Bracket Sprite** - This command works just like the ```IFB var``` command except instead of variables it gets sprite data. The avaiable data is ```psx``` for the X position, ```psy``` for the Y position, ```psz``` for the Z position, ```vsb``` for the sprite's visibility. 
+
+The comparison type parameter also includes an exclusive type, ```tch``` for touch. When using it set the value to the name of the sprite you want to check if the first sprite is touching.
+
+```IFB end``` **If bracket end** - This command defines the end of the If Bracket, making any code after it be unaffected by the condition.
+
 ### Advanced Logic
 Work in progress
 ### Sprite Commands
@@ -49,7 +60,7 @@ option1
 option2
 option3
 LOP inf
-WHN var ASM home
+IFB var ASM eql home
 WHN sel 001 name
 DLG name
 ASM menu1
@@ -78,7 +89,7 @@ LGS true
 LGO str1
 back
 WHN end
-WHN els
+IFB els
 WHN sel 001 name
 ASM home
 CLG name
@@ -90,6 +101,6 @@ option1
 option2
 option3
 WHN end
-WHN end
+IFB end
 LOP end
 ```
