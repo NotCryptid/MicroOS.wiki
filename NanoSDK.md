@@ -5,7 +5,7 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 
 ```DAN [name]``` Defines the application name listed in the library and title bar, has to be put in the first line.
 
-```DAI [asset name]``` Defines the application icon displayed in the library, has to be put in the first line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
+```DAI [asset name]``` Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
 
 ```ASM [name]``` Defines the application submenu, the uses of this command are explained in Advanced Logic. An app cannot function without the submenu being defined in the third line.
 
