@@ -23,9 +23,7 @@ Basic logic mostly revolves around a singular command, ```IFB [action] [type] [v
 
 ```IFB btn [button state] [button]``` **If Bracket Button** - This command will run the code inside the if bracket only if the set button condition is met. The button conditions include ```dwn``` for the button currently being held down and ```ndn``` for the button not currently being held down. The avaiable buttons are ```btna``` for the A button, ```btnb``` for the B button, ```dpdl``` for DPAD Left, ```dpdr``` for DPAD Right, ```dpdu``` for DPAD Up and ```dpdd``` for DPAD Down.
 
-```IFB spr [variable] [comparison type] [comparison value]``` **If Bracket Sprite** - This command works just like the ```IFB var``` command except instead of variables it gets sprite data. The avaiable data is ```psx``` for the X position, ```psy``` for the Y position, ```psz``` for the Z position, ```vsb``` for the sprite's visibility. 
-
-The comparison type parameter also includes an exclusive type, ```tch``` for touch. When using it set the value to the name of the sprite you want to check if the first sprite is touching.
+```IFB spr [variable] [comparison type] [comparison value]``` **If Bracket Sprite** - This command works just like the ```IFB var``` command except instead of variables it gets sprite data. The avaiable data is ```psx``` for the X position, ```psy``` for the Y position, ```psz``` for the Z position, ```vsb``` for the sprite's visibility. The comparison type parameter also includes an exclusive type, ```tch``` for touch. When using it set the value to the name of the sprite you want to check if the first sprite is touching.
 
 ```IFB end``` **If bracket end** - This command defines the end of the If Bracket, making any code after it be unaffected by the condition.
 
