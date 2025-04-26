@@ -14,19 +14,19 @@ On this page you'll learn how to set up the MicroOS project in your desired IDE 
 5. Select ```Go Ahead!```
 ### Building the Operating System
 > [!NOTE]
-> You can skip steps 1-6 if you set up the project in the Makecode Arcade Website
+> You can skip steps 1-6 if you set up the project in the Makecode Arcade Website and you can skip step 1 if you're not planning on making any changes.
 1. Upload the source code to a github repository.
 > [!IMPORTANT]
 > Ensure the main branch is named ```master```
 2. Head over to the [Microsoft MakeCode Arcade](https://arcade.makecode.com/) website.
 3. Select ```import```
-> Without signing into github
+> Without signing into GitHub
 4. Select ```Import URL...```
 5. Input your GitHub repository url.
 > [!IMPORTANT]
-> Ensure your GitHub repository is public.
+> If you are not using the MicroOS repository, ensure your GitHub repository is public.
 6. Select ```Go Ahead!```
-> With signing into github (Recommended)
+> With signing into GitHub (Recommended)
 4. Select ```Your GitHub Repo...```
 5. Sign in with GitHub.
 6. Select your GitHub repository.
