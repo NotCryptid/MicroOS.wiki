@@ -4,6 +4,10 @@ NanoSDK is the software that allows you to create MicroOS applications locally u
 The commands and their parameters are listed with a ```highlighted``` background and [square brackets] around the short description of the parameter, with a full version of their name written in **bold letters** right next to them.
 
 Whenever a number parameter is used the number has to be at least 3 characters long. If it does not meet that requirement, add 0's at the beggining of the number until it is 3 characters long.
+
+>[!Important]
+>Currently due to the current design of the on-screen keyboard, each line is limited to 36 character. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
+
 ### Basic Commands
 Basic commands are the bare bone features of NanoSDK, often required for the app to function.
 
