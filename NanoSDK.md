@@ -29,7 +29,7 @@ Basic logic mostly revolves around a singular command, ```IFB [action] [type] [v
 
 Another type of command which falls under Basic Logic is ```LOP [amount/parameter]``` **Loop**. This command will repeat all the code inside its bracket the specified amount of times. The different parameters are described below.
 
-```LOP [number] **Loop** - This command is the beginning of the loop, you can set the number to either a number of your choice or ```inf``` if you want the loop to never end unless specified.
+```LOP [number]``` **Loop** - This command is the beginning of the loop, you can set the number to either a number of your choice or ```inf``` if you want the loop to never end unless specified.
 
 ```LOP EXT``` **Loop Exit** - This command escapes the loop its in, this is useful when using the ```LOP inf``` loop.
 
