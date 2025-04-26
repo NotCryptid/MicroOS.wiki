@@ -2,5 +2,5 @@ This is a page dedicated to all the known issues in the latest commit and releas
 
 ### Latest Release
 None
-### Latest commit
+### Latest Commit
 None
