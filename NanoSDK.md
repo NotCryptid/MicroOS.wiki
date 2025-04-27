@@ -15,7 +15,7 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 
 ```DAI [asset name]``` **Define Application Icon** - Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
 
-```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in Advanced Logic. An app cannot function without the submenu being defined in the third line.
+```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic). An app cannot function without the submenu being defined in the third line.
 
 ```PRN [string]``` **Print** - Displays a pop up window with the inputed string.
 
