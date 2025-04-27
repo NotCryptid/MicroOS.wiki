@@ -6,7 +6,7 @@ The commands and their parameters are listed with a ```highlighted``` background
 Whenever a number parameter is used the number has to be at least 3 characters long. If it does not meet that requirement, add 0's at the beggining of the number until it is 3 characters long.
 
 >[!Important]
->Currently due to the current design of the on-screen keyboard, each line is limited to 36 character. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
+>Currently due to the current design of the on-screen keyboard, each line is limited to 36 characters. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
 
 ### Basic Commands
 Basic commands are the bare bone features of NanoSDK, often required for the app to function.
@@ -40,7 +40,17 @@ Another type of command which falls under Basic Logic is ```LOP [amount/paramete
 ```LOP end``` **Loop End** - This command closes off the loop, making all the code writen after it not be ran as part of the loop.
 
 ### Advanced Logic
-Work in progress
+Advanced Logic will help you make more advanced apps as well as teach you how to work around the software limitations.
+
+```[string]#BLW``` **Below** - This command lets you write longer commands and strings in order to work around the 36 character per line limit, entering this command at the end of a line will extend it to the line below. This command also unlocks more advanced uses of previously introduced commands, which will are explained below.
+
+```LOP #BLW``` **Loop Below** - This modifier of the Loop command will let you add an ```IFB``` **If Bracket** parameter to the loop in order to keep the loop running until said parameter is met. Using this method does not require using the ```IFB End``` **If Bracket End** command after writing the if bracket.
+
+```WHN [action] [type] [value] [aditional]``` **When** - This command will be ran whenever the requirement is met. Using this command is identical to using the ```IFB``` **If Bracket** command which was explained in [Basic Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#basic-logic). This command can also be surrounded with an ```IFB``` **If Bracket** in order to make the command not run when the condition of the If Bracket is not met.
+
+```WHN end``` **When End** - Just like the ```IFB end``` **If Bracket End** command, this is used to close off the When Bracket.
+
+
 ### Sprite Commands
 Work in progress
 ### List GUI Commands
