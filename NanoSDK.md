@@ -50,6 +50,8 @@ Advanced Logic will help you make more advanced apps as well as teach you how to
 
 ```WHN end``` **When End** - Just like the ```IFB end``` **If Bracket End** command, this is used to close off the When Bracket.
 
+```IFB els``` **IF Bracket Else** - This command can be inserted between the ```IFB``` **If Bracket** and ```IFB end``` **If Bracket** commands, in order to make all code below the ```IFB els``` only be ran when the condition of the original ```IFB``` is not met.
+
 
 ### Sprite Commands
 Work in progress
