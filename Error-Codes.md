@@ -19,3 +19,5 @@ On this page you can find every error code that can occur in MicroOS
 * 404 - Specified variable not found
 * 405 - Specified command not found
 ### 500 Error codes - Other
+* 501 - Test
+* 502 - Unknown error
