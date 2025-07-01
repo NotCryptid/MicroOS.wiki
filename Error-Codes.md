@@ -1,0 +1,18 @@
+### Introduction
+On this page you can find every error code that can occur in MicroOS
+### 100 Error codes - File System
+* 101 - File not found
+* 102 - Directory not found
+* 103 - Unable to complete operation due to unknown reason
+* 104 - Unable to access directory due to insufficient permissions
+* 105 - Unable to open file due to insufficient permissions
+* 106 - Unable to modify directory due to insufficient permissions
+* 107 - Unable to modify file due to insufficient permissions
+### 200 Error codes - System
+
+### 300 Error codes - App
+
+### 400 Error codes - Missing Item
+* 401 - 
+* 401 - 
+### 500 Error codes - Other
