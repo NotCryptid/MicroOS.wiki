@@ -13,6 +13,9 @@ On this page you can find every error code that can occur in MicroOS
 ### 300 Error codes - App
 
 ### 400 Error codes - Missing Item
-* 401 - 
-* 401 - 
+* 401 - Missing app definition
+* 402 - Missing bracket ending
+* 403 - Specified asset not found
+* 404 - Specified variable not found
+* 405 - Specified command not found
 ### 500 Error codes - Other
