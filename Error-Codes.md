@@ -11,9 +11,10 @@ On this page you can find every error code that can occur in MicroOS
 * 108 - File corrupt
 ### 200 Error codes - System
 * 201 - Requested process missing
+* 202 - Requested sprite missing
 ### 300 Error codes - App
 
-### 400 Error codes - Missing Item
+### 400 Error codes - Missing App Item
 * 401 - Missing app definition
 * 402 - Missing bracket ending
 * 403 - Specified asset not found
