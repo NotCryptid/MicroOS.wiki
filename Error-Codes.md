@@ -12,6 +12,7 @@ On this page you can find every error code that can occur in MicroOS
 ### 200 Error codes - System
 * 201 - Requested process missing
 * 202 - Requested sprite missing
+* 203 - Kernel error
 ### 300 Error codes - App
 
 ### 400 Error codes - Missing App Item
