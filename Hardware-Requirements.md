@@ -5,11 +5,11 @@ Here are the rough specs you need to run the software.
 ### Barebones (15-20 fps)
 - 32Mhz CPU
 - 100KB of RAM
-- 1MB of storage
+- 512KB of storage
 ### Bearable (30-45 fps)
 - 64Mhz CPU
 - 128KB of RAM
-- 1MB of storage
+- 512KB of storage
 - Quite literally a MicroBit 2.2
 ### Recommended (60-150 fps)
 - 120-216Mhz CPU
