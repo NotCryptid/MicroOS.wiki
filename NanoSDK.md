@@ -1,5 +1,5 @@
 ### Introduction
-NanoSDK is the software that allows you to create Micro:OS applications locally using the NanoCode App built into every stock Micro:OS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
+NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
 
 The commands and their parameters are listed with a ```highlighted``` background and [square brackets] around the short description of the parameter, with a full version of their name written in **bold letters** right next to them.
 
@@ -13,7 +13,7 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 
 ```DAN [name]``` **Define Application Name** - Defines the application name listed in the library and title bar, has to be put in the first line.
 
-```DAI [asset name]``` **Define Application Icon** - Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default Micro:OS application icon.
+```DAI [asset name]``` **Define Application Icon** - Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
 
 ```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic). An app cannot function without the submenu being defined in the third line.
 
