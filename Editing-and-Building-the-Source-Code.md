@@ -1,12 +1,12 @@
 ### Introduction
-On this page you'll learn how to set up the Micro:OS project in your desired IDE as well as how to build your Micro:OS project.
-### Setting up the Micro:OS project in VS Code
+On this page you'll learn how to set up the MicroOS project in your desired IDE as well as how to build your MicroOS project.
+### Setting up the MicroOS project in VS Code
 1. Download the [MakeCode Arcade extension](https://marketplace.visualstudio.com/items?itemName=ms-edu.pxt-vscode-web) for Visual Studio Code.
 2. Download and unzip the [source code](https://github.com/NotCryptid/MicroOS/archive/refs/heads/master.zip)
 3. Open the source code folder in Visual Studio Code.
 4. Head over to the ```Asset Explorer``` tab on the sidebar.
 5. Select ```Install Project Dependencies``` from the ```actions``` menu.
-### Setting up the Micro:OS project on the MakeCode Website
+### Setting up the MicroOS project on the MakeCode Website
 1. Head over to the [Microsoft MakeCode Arcade](https://arcade.makecode.com/) website.
 2. Select ```import```
 3. Select ```Import URL...```
@@ -24,7 +24,7 @@ On this page you'll learn how to set up the Micro:OS project in your desired IDE
 4. Select ```Import URL...```
 5. Input your GitHub repository url.
 > [!IMPORTANT]
-> If you are not using the Micro:OS repository, ensure your GitHub repository is public.
+> If you are not using the MicroOS repository, ensure your GitHub repository is public.
 6. Select ```Go Ahead!```
 > With signing into GitHub (Recommended)
 4. Select ```Your GitHub Repo...```
