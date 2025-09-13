@@ -1,5 +1,5 @@
 ### Introduction
-On this page you can find every error code that can occur in Micro:OS
+On this page you can find every error code that can occur in MicroOS
 ### 100 Error codes - File System
 * 101 - File not found
 * 102 - Directory not found
