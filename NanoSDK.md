@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
 
 The commands and their parameters are listed with a ```highlighted``` background and [square brackets] around the short description of the parameter, with a full version of their name written in **bold letters** right next to them.
@@ -8,7 +8,7 @@ Whenever a number parameter is used the number has to be at least 3 characters l
 >[!Important]
 >Currently due to the current design of the on-screen keyboard, each line is limited to 36 characters. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
 
-### Basic Commands
+# Basic Commands
 Basic commands are the bare bone features of NanoSDK, often required for the app to function.
 
 ```DAN [name]``` **Define Application Name** - Defines the application name listed in the library and title bar, has to be put in the first line.
@@ -20,7 +20,7 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 ```PRN [string]``` **Print** - Displays a pop up window with the inputted string.
 
 ```END [error]``` **End** - Force closes the application. An optional error message can be added.
-### Basic Logic
+# Basic Logic
 Basic logic mostly revolves around a singular command, ```IFB [action] [type] [value] [additional]``` **If Bracket**. This command has many sub commands called actions, which will be described below.
 
 ```IFB var [variable name] [comparison type] [comparison value]``` **If Bracket Variable** - This command triggers the code found inside the if bracket if the specified condition is met. There are different comparison types which all do different things. There is ```eql``` for **equals**, this will trigger the code if the variable is equal to the specified value, this is the only comparison type that works with strings. There is ```mor``` for **more**, this will trigger the code if the variable is higher than the specified value. There is ```les``` for **less**, this will trigger the code if the variable is less than the specified value. There is ```moe``` for **more or equal**, this will trigger the code if the variable is equal or higher than the specified value. And at last there is ```loe``` for **less or equal**, this will trigger the code if the variable is equal or less than the specified value. 
@@ -39,7 +39,7 @@ Another type of command which falls under Basic Logic is ```LOP [amount/paramete
 
 ```LOP end``` **Loop End** - This command closes off the loop, making all the code written after it not be ran as part of the loop.
 
-### Advanced Logic
+# Advanced Logic
 Advanced Logic will help you make more advanced apps as well as teach you how to work around the software limitations.
 
 ```[string]:BLW``` **Below** - This command lets you write longer commands and strings in order to work around the 36 character per line limit, entering this command at the end of a line will extend it to the line below. This command also unlocks more advanced uses of previously introduced commands, which will are explained below.
@@ -53,21 +53,21 @@ Advanced Logic will help you make more advanced apps as well as teach you how to
 ```IFB els``` **IF Bracket Else** - This command can be inserted between the ```IFB``` **If Bracket** and ```IFB end``` **If Bracket** commands, in order to make all code below the ```IFB els``` only be ran when the condition of the original ```IFB``` is not met.
 
 
-### Sprite Commands
+# Sprite Commands
 Work in progress
-### List GUI Commands
+# List GUI Commands
 Work in progress
-### Radio Commands
+# Radio Commands
 Work in progress
-### Device Management Commands
+# Device Management Commands
 Work in progress
-### Assets
+# Assets
 Work in progress
-### Compiling
+# Compiling
 Work in progress
-### Optimizations
+# Optimizations
 Work in progress
-### Examples
+# Examples
 This is an example of a simple app featuring a List GUI.
 ```ruby
 DAN example
