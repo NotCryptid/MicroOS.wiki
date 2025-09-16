@@ -3,7 +3,7 @@ This page talks about the different precompiled builds of MicroOS and their appl
 
 # Modern Versions
 Every device and its compatible build is listed in the table below
-### Build Compatibility Table
+## Build Compatibility Table
 | Vendor             | Product                       | Group        | Compatible File      |
 |--------------------|-------------------------------|--------------|----------------------|
 | Adafruit           | PyBadge                       | D5           | MicroOS-D5.uf2       |
@@ -45,9 +45,9 @@ I don't own a device from the D5 so if you're reporting a bug from one please ke
 These are custom boards that require custom firmware, please do not open issues regarding custom firmware.
 
 # v0.0.4 and Below
-### microbit.hex
+## microbit.hex
 This one is pretty self explanatory, its a build for Arcade shields for the Micro:Bit, the Newbit Arcade Shield to be precise, it should work with other shields but i have not tested that.
-### arcade.uf2
+## arcade.uf2
 This build is dedicated for the F4 group and will not work on a device from any other group.
 
 # Issues
