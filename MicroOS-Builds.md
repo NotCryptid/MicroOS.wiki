@@ -36,4 +36,4 @@ This one is pretty self explanatory, its a build for Arcade shields for the Micr
 This build is dedicated for the STM32F4 group and will not work on a device from any other group.
 
 # Issues
-If you encounter an issue on your device feel free to create an [issue](https://github.com/NotCryptid/MicroOS/issues/new)
+If you encounter an issue on your device feel free to create an [issue](https://github.com/NotCryptid/MicroOS/issues/new?template=bug_report.md)
