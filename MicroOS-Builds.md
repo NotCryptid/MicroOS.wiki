@@ -24,7 +24,7 @@ Every device and its compatible build is listed in the table below
 | Nordic             | N3³                           | N3           | MicroOS-N3.uf2¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
 | Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³⁴  | R2           | MicroOS-R2.uf2¹      |
-| Raspberry Pi       | Pi Zero                       | pi0          | none¹                |
+| Raspberry Pi       | Pi Zero                       | pi0          | binary.js¹           |
 | STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
 | TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
 
