@@ -1,6 +1,6 @@
-### Introduction
+# Introduction
 On this page you can find every error code that can occur in MicroOS
-### 100 Error codes - File System
+# 100 Error codes - File System
 * 101 - File not found
 * 102 - Directory not found
 * 103 - Unable to complete operation due to unknown reason
@@ -10,18 +10,18 @@ On this page you can find every error code that can occur in MicroOS
 * 107 - Unable to modify file due to insufficient permissions
 * 108 - File corrupt
 * 109 - Unknown file extension
-### 200 Error codes - System
+# 200 Error codes - System
 * 201 - Requested process missing
 * 202 - Requested sprite missing
 * 203 - Kernel error
-### 300 Error codes - App
+# 300 Error codes - App
 
-### 400 Error codes - Missing App Item
+# 400 Error codes - Missing App Item
 * 401 - Missing app definition
 * 402 - Missing bracket ending
 * 403 - Specified asset not found
 * 404 - Specified variable not found
 * 405 - Specified command not found
-### 500 Error codes - Other
+# 500 Error codes - Other
 * 501 - Test
 * 502 - Unknown error
