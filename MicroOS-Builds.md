@@ -10,7 +10,7 @@ Every device and its compatible build is listed in the table below
 | Adafruit           | PyBadge LC                    | D5           | MicroOS-D5.uf2       |
 | Adafruit           | EdgeBadge                     | D5           | MicroOS-D5.uf2       |
 | Adafruit           | PyGamer                       | D5           | MicroOS-D5.uf2       |
-| ELECFREAKS         | Retro Arcade for Education³   | F4           | MicroOS-F4.uf2       |
+| ELECFREAKS         | Retro Arcade for Education³⁴  | F4           | MicroOS-F4.uf2       |
 | ELECFREAKS         | micro:bit Retro Shield        | micro:bit v2 | MicroOS-microbit.hex |
 | GHI                | BrainPad Arcade               | F4           | MicroOS-F4.uf2       |
 | iCShop             | micro:bit Game:Bit Shield     | micro:bit v2 | MicroOS-microbit.hex |
@@ -18,12 +18,12 @@ Every device and its compatible build is listed in the table below
 | Kitronik           | ARCADE Max³                   | D5           | MicroOS-D5.uf2       |
 | Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex |
 | KittenBot          | Meowbit                       | F4           | MicroOS-F4.uf2       |
-| KittenBot          | Newbit Arcade Shield²³        | micro:bit v2 | MicroOS-microbit.hex |
+| KittenBot          | Newbit Arcade Shield²³⁴       | micro:bit v2 | MicroOS-microbit.hex |
 | Microchip          | D5³                           | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
 | Nordic             | N3³                           | N3           | MicroOS-N3.uf2¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
-| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³   | R2           | MicroOS-R2.uf2¹      |
+| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³⁴  | R2           | MicroOS-R2.uf2¹      |
 | STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
 | TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
 
@@ -32,6 +32,8 @@ Every device and its compatible build is listed in the table below
 ² - Compatibility guaranteed
 
 ³ - Device preset used to compile group
+
+⁴ - Recommended device
 
 # v0.0.4 and Below
 ### microbit.hex
