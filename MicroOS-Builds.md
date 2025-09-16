@@ -23,7 +23,7 @@ Every device and its compatible build is listed in the table below
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | STM32F4      | MicroOS-STM32F4.uf2    |
 | Nordic             | N3                            | nRF52833     | MicroOS-N3.uf2*        |
 | Ovobot             | Xtron Pro                     | STM32F4      | MicroOS-STM32F4.uf2    |
-| Raspberry Pi       | R2                            | RP2040       | MicroOS-RP2040.uf2*,** |
+| Raspberry Pi       | RP2040 / Pi Pico (RP2040)     | RP2040       | MicroOS-RP2040.uf2*,** |
 | STMicroelectronics | F4                            | STM32F4xx    | MicroOS-STM32F4.uf2*   |
 | TinkerGen          | GameGo                        | STM32F4      | MicroOS-STM32F4.uf2    |
 
