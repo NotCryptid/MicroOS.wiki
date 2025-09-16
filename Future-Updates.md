@@ -1,10 +1,11 @@
 # Introduction
 This page contains some semi confirmed features from the next few updates.
 # 0.0.5
-- WebChat functionality
-- App settings
-- Virtual machine utilities
-- Items in list menus get highlighted on hover
+- WebChat functionality (In Progress)
+- App settings (In Progress)
+- File creation and management (In Progress)
+- Virtual machine utilities (Done)
+- Items in list menus get highlighted on hover (Done)
 
 Estimated Release Date: October/November 2025
 # 0.0.6
