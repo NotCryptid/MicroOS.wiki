@@ -19,7 +19,7 @@ Every device and its compatible build is listed in the table below
 | Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex |
 | KittenBot          | Meowbit                       | F4           | MicroOS-F4.uf2       |
 | KittenBot          | Newbit Arcade Shield²³        | micro:bit v2 | MicroOS-microbit.hex |
-| Microchip          | D5                            | D5           | MicroOS-D5.uf2¹      |
+| Microchip          | D5³                           | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
 | Nordic             | N3³                           | N3           | MicroOS-N3.uf2¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
