@@ -29,6 +29,7 @@ Every device and its compatible build is listed in the table below
 
 
 \* - Requires custom firmware beforehand
+
 \** - Compatibility guaranteed
 
 # v0.0.4 and Below
