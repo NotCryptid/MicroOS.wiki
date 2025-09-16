@@ -1,6 +1,9 @@
 # Introduction
 To run MicroOS you need a Microsoft MakeCode Arcade comaptible device, such as a Micro:Bit or your run of the mill Arcade hardware.
 
+> [!IMPORTANT]
+> This page is horribly inaccurate and i'll update it once i get my paws on some more hardware.
+
 Here are the rough specs you need to run the software.
 # Barebones (15-20 fps)
 - 32Mhz CPU
