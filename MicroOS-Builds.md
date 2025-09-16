@@ -4,7 +4,7 @@ This page talks about the different precompiled builds of MicroOS and their appl
 # Modern Versions
 Every device and its compatible build is listed in the table below
 ### Build Compatibility Table
-| Vendor             | Product                       | Group        | File                   |
+| Vendor             | Product                       | Group        | Compatible File        |
 |--------------------|-------------------------------|--------------|------------------------|
 | Adafruit           | PyBadge                       | SAMD51       | MicroOS-SAMD51.uf2     |
 | Adafruit           | PyBadge LC                    | SAMD51       | MicroOS-SAMD51.uf2     |
