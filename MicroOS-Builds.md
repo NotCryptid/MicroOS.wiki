@@ -37,7 +37,7 @@ Every device and its compatible build is listed in the table below
 ### microbit.hex
 This one is pretty self explanatory, its a build for Arcade shields for the Micro:Bit, the Newbit Arcade Shield to be precise, it should work with other shields but i have not tested that.
 ### arcade.uf2
-This build is dedicated for the STM32F4 group and will not work on a device from any other group.
+This build is dedicated for the F4 group and will not work on a device from any other group.
 
 # Issues
 If you encounter an issue on your device feel free to create an [issue](https://github.com/NotCryptid/MicroOS/issues/new?template=bug_report.md)
