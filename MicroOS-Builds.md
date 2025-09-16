@@ -4,29 +4,28 @@ This page talks about the different precompiled builds of MicroOS and their appl
 # Modern Versions
 Every device and its compatible build is listed in the table below
 ### Build Compatibility Table
-| Vendor             | Product                       | Group        | Compatible File        |
-|--------------------|-------------------------------|--------------|------------------------|
-| Adafruit           | PyBadge                       | SAMD51       | MicroOS-SAMD51.uf2     |
-| Adafruit           | PyBadge LC                    | SAMD51       | MicroOS-SAMD51.uf2     |
-| Adafruit           | EdgeBadge                     | SAMD51       | MicroOS-SAMD51.uf2     |
-| Adafruit           | PyGamer                       | SAMD51       | MicroOS-SAMD51.uf2     |
-| ELECFREAKS         | Retro Arcade for Education³   | STM32F4      | MicroOS-STM32F4.uf2    |
-| ELECFREAKS         | micro:bit Retro Shield        | micro:bit v2 | MicroOS-microbit.hex   |
-| GHI                | BrainPad Arcade               | STM32F4      | MicroOS-STM32F4.uf2    |
-| iCShop             | micro:bit Game:Bit Shield     | micro:bit v2 | MicroOS-microbit.hex   |
-| Kitronik           | ARCADE                        | SAMD51       | MicroOS-SAMD51.uf2     |
-| Kitronik           | ARCADE Max³                   | SAMD51       | MicroOS-SAMD51.uf2     |
-| Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex   |
-| KittenBot          | Meowbit                       | STM32F4      | MicroOS-STM32F4.uf2    |
-| KittenBot          | Newbit Arcade Shield²³        | micro:bit v2 | MicroOS-microbit.hex   |
-| Microchip          | D5                            | SAMD51       | MicroOS-SAMD51.uf2¹    |
-| MyRobotTime (MRT)  | MRT Game Maker Kit            | STM32F4      | MicroOS-STM32F4.uf2    |
-| Nordic             | N3³                           | nRF52833     | MicroOS-N3.uf2¹        |
-| Ovobot             | Xtron Pro                     | STM32F4      | MicroOS-STM32F4.uf2    |
-| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³   | RP2040       | MicroOS-RP2040.uf2¹    |
-| STMicroelectronics | F4³                           | STM32F4xx    | MicroOS-STM32F4.uf2¹   |
-| TinkerGen          | GameGo                        | STM32F4      | MicroOS-STM32F4.uf2    |
-
+| Vendor             | Product                       | Group        | Compatible File      |
+|--------------------|-------------------------------|--------------|----------------------|
+| Adafruit           | PyBadge                       | D5           | MicroOS-D5.uf2       |
+| Adafruit           | PyBadge LC                    | D5           | MicroOS-D5.uf2       |
+| Adafruit           | EdgeBadge                     | D5           | MicroOS-D5.uf2       |
+| Adafruit           | PyGamer                       | D5           | MicroOS-D5.uf2       |
+| ELECFREAKS         | Retro Arcade for Education³   | F4           | MicroOS-F4.uf2       |
+| ELECFREAKS         | micro:bit Retro Shield        | micro:bit v2 | MicroOS-microbit.hex |
+| GHI                | BrainPad Arcade               | F4           | MicroOS-F4.uf2       |
+| iCShop             | micro:bit Game:Bit Shield     | micro:bit v2 | MicroOS-microbit.hex |
+| Kitronik           | ARCADE                        | D5           | MicroOS-D5.uf2       |
+| Kitronik           | ARCADE Max³                   | D5           | MicroOS-D5.uf2       |
+| Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex |
+| KittenBot          | Meowbit                       | F4           | MicroOS-F4.uf2       |
+| KittenBot          | Newbit Arcade Shield²³        | micro:bit v2 | MicroOS-microbit.hex |
+| Microchip          | D5                            | D5           | MicroOS-D5.uf2¹      |
+| MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
+| Nordic             | N3³                           | N3           | MicroOS-N3.uf2¹      |
+| Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
+| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³   | R2           | MicroOS-R2.uf2¹      |
+| STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
+| TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
 
 ¹ - Requires custom firmware beforehand
 
