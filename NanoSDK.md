@@ -55,8 +55,14 @@ Advanced Logic will help you make more advanced apps as well as teach you how to
 
 # Sprite Commands
 Work in progress
-# List GUI Commands
-Work in progress
+```CLG [Name]``` **Create ListGUI** - This command creates a blank ListGUI with a unique identifier.
+
+```LGP [X] [Y] [Name]``` **ListGUI Position** - This command defines the position of a ListGUI with 0,0 being the top left edge of the screen and 160,120 being the bottom right edge of the screen.
+
+```LGD [X] [Y] [Name]``` **ListGUI Dimensions** - This command defines the dimensions of a ListGUI.
+
+```LGO str[Amount] [Name]``` **ListGUI Options** - This command adds options to the defined ListGUI with Amount defining the amount of strings included in the ListGUI.
+
 # Radio Commands
 Work in progress
 # Device Management Commands
@@ -77,7 +83,7 @@ CLG name
 LGD 160 100 name
 LGP 080 060 name
 LGS true
-LGO str3
+LGO str3 name
 option1
 option2
 option3
@@ -90,7 +96,7 @@ CLG name
 LGD 160 100 name
 LGP 080 060 name
 LGS true
-LGO str1
+LGO str1 name
 back
 WHN sel 002 name
 DLG name
@@ -99,7 +105,7 @@ CLG name
 LGD 160 100 name
 LGP 080 060 name
 LGS true
-LGO str1
+LGO str1 name
 back
 WHN sel 003 name
 DLG name
@@ -108,7 +114,7 @@ CLG name
 LGD 160 100 name
 LGP 080 060 name
 LGS true
-LGO str1
+LGO str1 name
 back
 WHN end
 IFB els
@@ -118,7 +124,7 @@ CLG name
 LGD 160 100 name
 LGP 080 060 name
 LGS true
-LGO str3
+LGO str3 name
 option1
 option2
 option3
