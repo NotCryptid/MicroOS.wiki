@@ -55,6 +55,8 @@ Advanced Logic will help you make more advanced apps as well as teach you how to
 
 # Sprite Commands
 Work in progress
+
+# ListGUI Commands
 ```CLG [Name]``` **Create ListGUI** - This command creates a blank ListGUI with a unique identifier.
 
 ```LGP [X] [Y] [Name]``` **ListGUI Position** - This command defines the position of a ListGUI with 0,0 being the top left edge of the screen and 160,120 being the bottom right edge of the screen.
