@@ -1,7 +1,7 @@
 # Introduction
 This page contains some semi confirmed features from the next few updates.
 # 0.0.5
-- WebChat functionality (In Progress)
+- WebChat functionality (Done)
 - App settings (In Progress)
 - File creation and management (In Progress)
 - Virtual machine utilities (Done)
