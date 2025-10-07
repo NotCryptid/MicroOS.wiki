@@ -2,7 +2,7 @@
 This page contains some semi confirmed features from the next few updates.
 # 0.0.5
 - WebChat functionality (Done)
-- App settings (In Progress)
+- App settings (Done)
 - File creation and management (In Progress)
 - Virtual machine utilities (Done)
 - Items in list menus get highlighted on hover (Done)
