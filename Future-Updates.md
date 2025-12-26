@@ -7,12 +7,12 @@ This page contains some semi confirmed features from the next few updates.
 - Virtual machine utilities (Done)
 - Items in list menus get highlighted on hover (Done)
 
-Estimated Release Date: October/November 2025
+Estimated Release Date: January 2026
 # 0.0.6
 - More device information in settings
 - More device functionality
 
-Estimated Release Date: December 2025/January 2026
+Estimated Release Date: January/February 2026
 # 0.1.0
 - NanoSDK 2026.1
 
