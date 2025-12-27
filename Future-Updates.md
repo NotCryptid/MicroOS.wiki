@@ -1,14 +1,8 @@
 # Introduction
 This page contains some semi confirmed features from the next few updates.
-# 0.0.5
-- WebChat functionality (Done)
-- App settings (Done)
-- File creation and management (In Progress)
-- Virtual machine utilities (Done)
-- Items in list menus get highlighted on hover (Done)
-
-Estimated Release Date: January 2026
 # 0.0.6
+- Fixed file pasting
+- F4/F4xx support?
 - More device information in settings
 - More device functionality
 
