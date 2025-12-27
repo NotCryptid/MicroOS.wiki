@@ -21,7 +21,7 @@ Every device and its compatible build is listed in the table below
 | KittenBot          | Newbit Arcade Shield²³⁴       | micro:bit v2 | MicroOS-microbit.hex |
 | Microchip          | D5³                           | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
-| Nordic             | N3³                           | N3           | MicroOS-N3.uf2¹      |
+| Nordic             | N3³                           | N3           | MicroOS-N3.hex¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
 | Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³⁴  | R2           | MicroOS-R2.zip¹      |
 | Raspberry Pi       | Pi Zero³                      | pi0          | binary.js¹           |
