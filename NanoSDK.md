@@ -17,6 +17,8 @@ Basic commands are the bare bone features of NanoSDK, often required for the app
 
 ```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic). An app cannot function without the submenu being defined in the third line.
 
+```TXP [x position]``` **Title X Position** - Defined the application title x position. An app cannot function without the title x position being defined in the fourth line.
+
 ```PRN [string]``` **Print** - Displays a pop up window with the inputted string.
 
 ```END [error]``` **End** - Force closes the application. An optional error message can be added.
@@ -81,6 +83,7 @@ This is an example of a simple app featuring a List GUI.
 DAN example
 DAI default
 ASM home
+TXP 22
 CLG name
 LGD 160 100 name
 LGP 080 060 name
