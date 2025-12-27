@@ -11,6 +11,7 @@ On this page you can find every error code that can occur in MicroOS
 * 108 - File corrupt
 * 109 - Unknown file extension
 * 110 - Invalid file name
+* 111 - Invalid file extension
 # 200 Error codes - System
 * 201 - Requested process missing
 * 202 - Requested sprite missing
