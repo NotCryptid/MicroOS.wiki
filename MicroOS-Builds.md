@@ -40,7 +40,7 @@ Every device and its compatible build is listed in the table below
 ### Pi Zero
 I don't know how to run MicroOS on the Pi Zero so please do not open issues asking for help.
 ### D5 and F4
-I don't own a device from the D5 so if you're reporting a bug from one please keep in mind that i can't exactly test on one.
+I don't own a device from the D5 and F4 groups so if you're reporting a bug from one please keep in mind that i can't exactly test on one.
 ### F4xx and D5c
 These are custom boards that require custom firmware, please do not open issues regarding custom firmware.
 
