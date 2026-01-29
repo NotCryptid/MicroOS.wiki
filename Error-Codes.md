@@ -18,7 +18,8 @@ On this page you can find every error code that can occur in MicroOS
 * 203 - Kernel error
 * 204 - Invalid username
 # 300 Error codes - App
-
+* 301 - Invalid Command
+* 302 - Invalid Parameter 
 # 400 Error codes - Missing App Item
 * 401 - Missing app definition
 * 402 - Missing bracket ending
