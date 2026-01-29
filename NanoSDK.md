@@ -59,13 +59,21 @@ Advanced Logic will help you make more advanced apps as well as teach you how to
 Work in progress
 
 # ListGUI Commands
-```CLG [Name]``` **Create ListGUI** - This command creates a blank ListGUI with a unique identifier.
+```CLG``` **Create ListGUI** - This command creates a blank ListGUI.
 
-```LGP [X] [Y] [Name]``` **ListGUI Position** - This command defines the position of a ListGUI with 0,0 being the top left edge of the screen and 160,120 being the bottom right edge of the screen.
+```LGP [X] [Y]``` **ListGUI Position** - This command defines the position of a ListGUI with 0,0 being the top left edge of the screen and 160,120 being the bottom right edge of the screen.
 
-```LGD [X] [Y] [Name]``` **ListGUI Dimensions** - This command defines the dimensions of a ListGUI.
+```LGD [X] [Y]``` **ListGUI Dimensions** - This command defines the dimensions of a ListGUI.
 
-```LGO str[Amount] [Name]``` **ListGUI Options** - This command adds options to the defined ListGUI with Amount defining the amount of strings included in the ListGUI.
+```LGO str[Amount]``` **ListGUI Options** - This command adds options to the defined ListGUI with Amount defining the amount of strings included in the ListGUI, with strings listed below the command.
+
+```LGS [Index] [Value]``` **ListGUI Set** - Sets the chosen index to the chosen value.
+
+```LGV [Index] [Variable]``` **ListGUI Value** - Sets the defined variable to the value at the chosen index.
+
+```LGR [Index]``` **ListGUI Remove** - Removes the value at the specified index.
+
+```DLG``` **Destroy ListGUI** - Deletes the ListGUI.
 
 # Radio Commands
 Work in progress
