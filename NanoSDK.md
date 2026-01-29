@@ -65,7 +65,7 @@ Work in progress
 
 ```LGD [X] [Y]``` **ListGUI Dimensions** - This command defines the dimensions of a ListGUI.
 
-```LGO str[Amount]``` **ListGUI Options** - This command adds options to the defined ListGUI with Amount defining the amount of strings included in the ListGUI, with strings listed below the command.
+```LGO str[Amount]``` **ListGUI Options** - This command sets the options of the defined ListGUI with Amount defining the amount of strings included in the ListGUI, with strings listed below the command.
 
 ```LGS [Index] [Value]``` **ListGUI Set** - Sets the chosen index to the chosen value.
 
