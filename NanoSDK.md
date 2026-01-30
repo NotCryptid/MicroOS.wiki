@@ -86,7 +86,7 @@ Work in progress
 # Optimizations
 Work in progress
 # Examples
-This is an example of a simple app featuring a List GUI.
+This is an example of a simple app featuring a List GUI. (very bad outdated example, i'll write a new one once im done with NanoSDK 2026.1)
 ```ruby
 DAN example
 DAI default
