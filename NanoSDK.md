@@ -38,7 +38,7 @@ Another type of command which falls under Basic Logic is ```LOP [amount/paramete
 ```LOP [number]``` **Loop** - This command is the beginning of the loop, you can set the number to either a number of your choice or ```inf``` if you want the loop to never end unless specified.
 
 >[!Warning]
->I highly advise against using infinite loops unless you really know what you're doing.
+>I highly advise against using infinite loops unless you really know what you're doing. Consider using a When statement instead.
 
 ```LOP EXT``` **Loop Exit** - This command escapes the loop its in, this is useful when using the ```LOP inf``` loop.
 
