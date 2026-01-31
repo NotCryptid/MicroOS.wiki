@@ -75,6 +75,8 @@ Work in progress
 
 ```DLG``` **Destroy ListGUI** - Deletes the ListGUI.
 
+```LGH [Mode]``` **ListGUI Highlight** - Sets the ListGUI item highlight mode, set it to ```off``` for no highlight, ```auto``` for the mouse to highlight items or to a number to highlight a specific item.
+
 # Radio Commands
 Work in progress
 # Device Management Commands
