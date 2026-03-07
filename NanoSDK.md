@@ -150,3 +150,6 @@ WHN end
 IFB end
 LOP end
 ```
+
+# Backwards Compatibility 
+Due to the strict hardware limitations im working with backwards compatibility is not guaranteed. I'll try not to change half the syntax or the code compilation with an update but no promises.
