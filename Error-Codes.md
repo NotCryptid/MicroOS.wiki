@@ -17,6 +17,7 @@ On this page you can find every error code that can occur in MicroOS
 * 202 - Requested sprite missing
 * 203 - Kernel error
 * 204 - Invalid username
+* 205 - Fatal NanoSDK error
 # 300 Error codes - App
 * 301 - Invalid Command
 * 302 - Invalid Parameter 
