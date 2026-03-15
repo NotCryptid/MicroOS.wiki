@@ -8,6 +8,9 @@ Whenever a number parameter is used the number has to be at least 3 characters l
 >[!Important]
 >Currently due to the current design of the on-screen keyboard, each line is limited to 36 characters. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
 
+>[!Warning]
+>When writing code in a virtual machine, avoid using ```~``` and ```§``` as they will make your project saving and compile incorrectly.
+
 # Basic Commands
 Basic commands are the bare bone features of NanoSDK, often required for the app to function.
 
