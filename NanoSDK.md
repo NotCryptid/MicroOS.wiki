@@ -1,161 +1,265 @@
-# Introduction
-NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide you'll learn about different commands, basic and advanced logic, compiling, different optimizations as well as see some example apps made with NanoSDK.
+# NanoSDK Documentation
 
-The commands and their parameters are listed with a ```highlighted``` background and [square brackets] around the short description of the parameter, with a full version of their name written in **bold letters** right next to them.
+---
 
-Whenever a number parameter is used the number has to be at least 3 characters long. If it does not meet that requirement, add 0's at the beginning of the number until it is 3 characters long.
+## 📝 Introduction
+NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide, you'll learn about different commands, basic and advanced logic, compiling, and optimizations.
 
->[!Important]
->Currently due to the current design of the on-screen keyboard, each line is limited to 36 characters. Working around this limitation is explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic).
+### ⌨️ Syntax Conventions
+* `COMMAND [parameter]` **Full Name**
+* **Number Padding**: All number parameters must be at least 3 characters long (e.g., 005).
+* **Line Limits**: Each line is limited to 36 characters.
 
->[!Warning]
->When writing code in a virtual machine, avoid using ```~``` and ```§``` as they will make your project save and compile incorrectly.
+> [!Important]
+> Currently due to the current design of the on-screen keyboard, each line is limited to 36 characters. Working around this limitation is explained in Advanced Logic.
 
-# Basic Commands
-Basic commands are the bare bone features of NanoSDK, often required for the app to function.
+> [!Warning]
+> When writing code in a virtual machine, avoid using `~` and `§` as they will make your project save and compile incorrectly.
 
-```DAN [name]``` **Define Application Name** - Defines the application name listed in the library and title bar, has to be put in the first line.
+---
 
-```DAI [asset name]``` **Define Application Icon** - Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to ```default``` in order to use the default MicroOS application icon.
+## 📋 Basic Commands
+Basic commands are the bare-bone features of NanoSDK, often required for the app to function.
 
-```ASM [name]``` **Application Submenu** - Defines the application submenu, the uses of this command are explained in [Advanced Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#advanced-logic). An app cannot function without the submenu being defined in the third line.
+### DAN [name]
+* **Full Name:** Define Application Name
+* **Description:** Defines the application name listed in the library and title bar, has to be put in the first line.
+* **Version:** 2026.1
 
-```TXP [x position]``` **Title X Position** - Defined the application title x position. An app cannot function without the title x position being defined in the fourth line.
+### DAI [asset name]
+* **Full Name:** Define Application Icon
+* **Description:** Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to `default` in order to use the default MicroOS application icon.
+* **Version:** 2026.1
 
-```PRN [string]``` **Print** - Displays a pop up window with the inputted string.
+### ASM [name]
+* **Full Name:** Application Submenu
+* **Description:** Defines the application submenu. An app cannot function without the submenu being defined in the third line.
+* **Version:** 2026.1
 
-```END [error]``` **End** - Force closes the application. An optional error message can be added.
-# Basic Logic
-Basic logic mostly revolves around a singular command, ```IFB [action] [type] [value] [additional]``` **If Bracket**. This command has many sub commands called actions, which will be described below.
+### TXP [x position]
+* **Full Name:** Title X Position
+* **Description:** Defined the application title x position. An app cannot function without the title x position being defined in the fourth line.
+* **Version:** 2026.1
 
-```IFB var [variable name] [comparison type] [comparison value]``` **If Bracket Variable** - This command triggers the code found inside the if bracket if the specified condition is met. There are different comparison types which all do different things. There is ```eql``` for **equals**, this will trigger the code if the variable is equal to the specified value, this is the only comparison type that works with strings. There is ```mor``` for **more**, this will trigger the code if the variable is higher than the specified value. There is ```les``` for **less**, this will trigger the code if the variable is less than the specified value. There is ```moe``` for **more or equal**, this will trigger the code if the variable is equal or higher than the specified value. And at last there is ```loe``` for **less or equal**, this will trigger the code if the variable is equal or less than the specified value. 
+### PRN [string]
+* **Full Name:** Print
+* **Description:** Displays a pop up window with the inputted string.
+* **Version:** 2026.1
 
-```IFB btn [button] [button state]``` **If Bracket Button** - This command will run the code inside the if bracket only if the set button condition is met. The button conditions include ```dwn``` for the button currently being held down and ```ndn``` for the button not currently being held down. The available buttons are ```btna``` for the A button, ```btnb``` for the B button, ```dpdl``` for DPAD Left, ```dpdr``` for DPAD Right, ```dpdu``` for DPAD Up and ```dpdd``` for DPAD Down.
+### END [error]
+* **Full Name:** End
+* **Description:** Force closes the application. An optional error message can be added.
+* **Version:** 2026.1
 
-```IFB spr [variable] [comparison type] [comparison value]``` **If Bracket Sprite** - This command works just like the ```IFB var``` command except instead of variables it gets sprite data. The available data is ```psx``` for the X position, ```psy``` for the Y position, ```psz``` for the Z position, ```vsb``` for the sprite's visibility. The comparison type parameter also includes an exclusive type, ```tch``` for touch. When using it set the value to the name of the sprite you want to check if the first sprite is touching.
+---
 
-```IFB end``` **If bracket end** - This command defines the end of the If Bracket, making any code after it be unaffected by the condition.
+## 🧠 Basic Logic
+Basic logic mostly revolves around the `IFB` and `LOP` systems.
 
-Another type of command which falls under Basic Logic is ```LOP [amount/parameter]``` **Loop**. This command will repeat all the code inside its bracket the specified amount of times. The different parameters are described below.
+### IFB var [variable name] [comparison type] [comparison value]
+* **Full Name:** If Bracket Variable
+* **Description:** Triggers code if the variable condition is met (`eql`, `mor`, `les`, `moe`, `loe`).
+* **Version:** 2026.1
 
-```LOP [number]``` **Loop** - This command is the beginning of the loop, you can set the number to either a number of your choice or ```inf``` if you want the loop to never end unless specified.
+### IFB btn [button] [button state]
+* **Full Name:** If Bracket Button
+* **Description:** Runs code based on button state (`btna`, `btnb`, `dpdl`, `dpdr`, `dpdu`, `dpdd`). States include `dwn` and `ndn`.
+* **Version:** 2026.1
 
->[!Warning]
->I highly advise against using infinite loops unless you really know what you're doing. Consider using a When statement instead.
+### IFB spr [variable] [comparison type] [comparison value]
+* **Full Name:** If Bracket Sprite
+* **Description:** Similar to `IFB var` but checks sprite data: `psx`, `psy`, `psz`, `vsb`. Includes `tch` for touch detection.
+* **Version:** 2026.1
 
-```LOP EXT``` **Loop Exit** - This command escapes the loop its in, this is useful when using the ```LOP inf``` loop.
+### IFB end
+* **Full Name:** If bracket end
+* **Description:** Defines the end of the If Bracket.
+* **Version:** 2026.1
 
-```LOP end``` **Loop End** - This command closes off the loop, making all the code written after it not be ran as part of the loop.
+### LOP [number]
+* **Full Name:** Loop
+* **Description:** Beginning of a loop. Set to a number or `inf` for infinite.
+* **Version:** 2026.1
 
-# Advanced Logic
-Advanced Logic will help you make more advanced apps as well as teach you how to work around the software limitations.
+### LOP EXT
+* **Full Name:** Loop Exit
+* **Description:** Escapes the loop it is currently in.
+* **Version:** 2026.1
 
-```[string]:BLW``` **Below** - This command lets you write longer commands and strings in order to work around the 36 character per line limit, entering this command at the end of a line will extend it to the line below. This command also unlocks more advanced uses of previously introduced commands, which will are explained below.
+### LOP end
+* **Full Name:** Loop End
+* **Description:** Closes off the loop.
+* **Version:** 2026.1
 
->[!Important]
->:BLW does NOT work in the first 4 lines of code.
+---
 
-```LOP :BLW``` **Loop Below** - This modifier of the Loop command will let you add an ```IFB``` **If Bracket** parameter to the loop in order to keep the loop running until said parameter is met. Using this method does not require using the ```IFB End``` **If Bracket End** command after writing the if bracket.
+## 🚀 Advanced Logic
+Tools to bypass hardware limitations and create complex behaviors.
 
-```WHN [action] [type] [value] [additional]``` **When** - This command will be ran whenever the requirement is met. Using this command is identical to using the ```IFB``` **If Bracket** command which was explained in [Basic Logic](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#basic-logic). This command can also be surrounded with an ```IFB``` **If Bracket** in order to make the command not run when the condition of the If Bracket is not met.
+### [string]:BLW
+* **Full Name:** Below
+* **Description:** Allows writing longer commands/strings by extending to the line below (works around the 36-character limit).
+* **Version:** 2026.1
 
-```WHN end``` **When End** - Just like the ```IFB end``` **If Bracket End** command, this is used to close off the When Bracket.
+### LOP :BLW
+* **Full Name:** Loop Below
+* **Description:** Allows adding an `IFB` parameter to a loop to keep it running until the condition is met.
+* **Version:** 2026.1
 
-```IFB els``` **IF Bracket Else** - This command can be inserted between the ```IFB``` **If Bracket** and ```IFB end``` **If Bracket** commands, in order to make all code below the ```IFB els``` only be ran when the condition of the original ```IFB``` is not met.
+### WHN [action] [type] [value] [additional]
+* **Full Name:** When
+* **Description:** Triggers whenever the requirement is met. Identical to `IFB` logic.
+* **Version:** 2026.1
 
+### WHN end
+* **Full Name:** When End
+* **Description:** Closes off the When Bracket.
+* **Version:** 2026.1
 
-# Sprite Commands
-Work in progress
+### IFB els
+* **Full Name:** IF Bracket Else
+* **Description:** Inserted between `IFB` and `IFB end` for code to run when the initial condition is not met.
+* **Version:** 2026.1
 
-# ListGUI Commands
-```CLG``` **Create ListGUI** - This command creates a blank ListGUI.
+---
 
-```LGP [X] [Y]``` **ListGUI Position** - This command defines the position of a ListGUI with 0,0 being the top left edge of the screen and 160,120 being the bottom right edge of the screen.
+## 👾 Sprite Commands
+* **Status:** Work in progress
+* **Version:** 2026.1
 
-```LGD [X] [Y]``` **ListGUI Dimensions** - This command defines the dimensions of a ListGUI.
+---
 
-```LGO str[Amount]``` **ListGUI Options** - This command sets the options of the defined ListGUI with Amount defining the amount of strings included in the ListGUI, with strings listed below the command.
+## 📃 ListGUI Commands
+Commands for managing list-based graphical interfaces.
 
-```LGS [Index] [Value]``` **ListGUI Set** - Sets the chosen index to the chosen value.
+### CLG
+* **Full Name:** Create ListGUI
+* **Description:** Creates a blank ListGUI.
+* **Version:** 2026.1
 
-```LGV [Index] [Variable]``` **ListGUI Value** - Sets the defined variable to the value at the chosen index.
+### LGP [X] [Y]
+* **Full Name:** ListGUI Position
+* **Description:** Defines position (0,0 top left to 160,120 bottom right).
+* **Version:** 2026.1
 
-```LGR [Index]``` **ListGUI Remove** - Removes the value at the specified index.
+### LGD [X] [Y]
+* **Full Name:** ListGUI Dimensions
+* **Description:** Defines the dimensions of a ListGUI.
+* **Version:** 2026.1
 
-```DLG``` **Destroy ListGUI** - Deletes the ListGUI.
+### LGO str[Amount]
+* **Full Name:** ListGUI Options
+* **Description:** Sets the options with strings listed below the command.
+* **Version:** 2026.1
 
-```LGH [Mode]``` **ListGUI Highlight** - Sets the ListGUI item highlight mode, set it to ```off``` for no highlight, ```auto``` for the mouse to highlight items or to a number to highlight a specific item.
+### LGS [Index] [Value]
+* **Full Name:** ListGUI Set
+* **Description:** Sets the chosen index to the chosen value.
+* **Version:** 2026.1
 
-# Radio Commands
-Work in progress
-# Device Management Commands
-Work in progress
-# Assets
-Work in progress
-# Compiling
-Compiling a NanoSDK app is very simple, just hit the ```Compile``` button in the NanoCode top bar and enter the name of the app file. Afterwards you should find your compiled app in User Files.
-# Optimizations
-Work in progress
-# Examples
+### LGV [Index] [Variable]
+* **Full Name:** ListGUI Value
+* **Description:** Sets the defined variable to the value at the chosen index.
+* **Version:** 2026.1
+
+### LGR [Index]
+* **Full Name:** ListGUI Remove
+* **Description:** Removes the value at the specified index.
+* **Version:** 2026.1
+
+### DLG
+* **Full Name:** Destroy ListGUI
+* **Description:** Deletes the ListGUI.
+* **Version:** 2026.1
+
+### LGH [Mode]
+* **Full Name:** ListGUI Highlight
+* **Description:** Sets highlight mode (`off`, `auto`, or a specific number).
+* **Version:** 2026.1
+
+---
+
+## 📻 Radio Commands
+* **Status:** Work in progress
+* **Version:** 2026.1
+
+---
+
+## 🔌 Device Management Commands
+* **Status:** Work in progress
+* **Version:** 2026.1
+
+---
+
+## 🎨 Assets
+* **Status:** Work in progress
+* **Version:** 2026.1
+
+---
+
+## 📦 Compiling
+* **Version:** 2026.1
+Compiling a NanoSDK app is simple:
+1. Hit the `Compile` button in the NanoCode top bar.
+2. Enter your desired name of the app file.
+3. Find your compiled app in **User Files**.
+
+---
+
+## ⚡ Optimizations
+* **Status:** Work in progress
+* **Version:** 2026.1
+
+---
+
+## 📚 Examples
+* **Version:** 2026.1
 This is an example of a simple app featuring a List GUI. (very bad outdated example, i'll write a new one once im done with NanoSDK 2026.1)
+
 ```ruby
-DAN example
+DAN Counter
 DAI default
-ASM home
-TXP 22
-CLG name
-LGD 160 100 name
-LGP 080 060 name
-LGS true
-LGO str3 name
-option1
-option2
-option3
+ASM zero
+TXP 020
+CLG
+LGD 160 097
+LGP 080 058
+LGH auto
+LGO str3
+Count: 0
+Add
+Reset
 LOP inf
-IFB var ASM eql home
-WHN sel 001 name
-DLG name
-ASM menu1
-CLG name
-LGD 160 100 name
-LGP 080 060 name
-LGS true
-LGO str1 name
-back
-WHN sel 002 name
-DLG name
-ASM menu2
-CLG name
-LGD 160 100 name
-LGP 080 060 name
-LGS true
-LGO str1 name
-back
-WHN sel 003 name
-DLG name
-ASM menu3
-CLG name
-LGD 160 100 name
-LGP 080 060 name
-LGS true
-LGO str1 name
-back
+IFB var ASM eql zero
+WHN sel 002
+ASM one
+LGS 000 Count: 1
+WHN end
+WHN sel 003
+ASM zero
+LGS 000 Count: 0
 WHN end
 IFB els
-WHN sel 001 name
-ASM home
-CLG name
-LGD 160 100 name
-LGP 080 060 name
-LGS true
-LGO str3 name
-option1
-option2
-option3
+IFB var ASM eql one
+WHN sel 002
+ASM two
+LGS 000 Count: 2
+WHN end
+WHN sel 003
+ASM zero
+LGS 000 Count: 0
+WHN end
+IFB els
+IFB var ASM eql two
+WHN sel 002
+ASM three
+LGS 000 Count: 3
+WHN end
+WHN sel 003
+ASM zero
+LGS 000 Count: 0
 WHN end
 IFB end
+IFB end
+IFB end
 LOP end
-```
-
-# Backwards Compatibility 
-Due to the strict hardware limitations im working with backwards compatibility is not guaranteed. I'll try not to change half the syntax or the code compilation with an update but no promises.
