@@ -93,7 +93,7 @@ Work in progress
 # Assets
 Work in progress
 # Compiling
-Work in progress
+Compiling a NanoSDK app is very simple, just hit the ```Compile``` button in the NanoCode top bar and enter the name of the app file. Afterwards you should find your compiled app in User Files.
 # Optimizations
 Work in progress
 # Examples
