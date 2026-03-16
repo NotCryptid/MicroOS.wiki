@@ -214,7 +214,7 @@ Compiling a NanoSDK app is simple:
 
 ## 📚 Examples
 * **Version:** 2026.1
-This is an example of a simple app featuring a List GUI. (very bad outdated example, i'll write a new one once im done with NanoSDK 2026.1)
+This is an example of a simple counter app thing.
 
 ```ruby
 DAN Counter
