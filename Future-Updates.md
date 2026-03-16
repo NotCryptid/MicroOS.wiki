@@ -17,3 +17,9 @@ Estimated Release Date: April/May
 - Write app
 
 Estimated Release Date: June/July
+
+# 0.1.3 / 0.2.0 (idk yet)
+- Device Info in settings
+- NanoFS Improvements
+
+Estimated Release Date: Late 2026
