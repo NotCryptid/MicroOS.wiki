@@ -1,13 +1,19 @@
 # Introduction
 This page contains some semi confirmed features from the next few updates.
-# 0.0.6
-- Fixed file pasting
-- F4/F4xx support?
-- More device information in settings
-- More device functionality
 
-Estimated Release Date: January/February 2026
 # 0.1.0
 - NanoSDK 2026.1
+- Scroll Bar fixes
+- NanoCode
 
-Estimated Release Date: 2026?
+Estimated Release Date: March
+
+# 0.1.1
+- Themes
+
+Estimated Release Date: April/May
+
+# 0.1.2
+- Write app
+
+Estimated Release Date: June/July
