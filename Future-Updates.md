@@ -1,13 +1,6 @@
 # Introduction
 This page contains some semi confirmed features from the next few updates.
 
-# 0.1.0
-- NanoSDK 2026.1
-- Scroll Bar fixes
-- NanoCode
-
-Estimated Release Date: March
-
 # 0.1.1
 - Themes
 
