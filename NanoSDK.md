@@ -93,6 +93,26 @@ Basic logic mostly revolves around the `IFB` and `LOP` systems.
 
 ---
 
+## 🧮 Variables
+Variables let you store information for later reuse.
+
+### DVR [variable name] [value]
+* **Full Name:** Define Variable
+* **Description:** Defines a new variable. With the option to include a value.
+* **Version:** 2026.3
+
+### SVR [variable name] [new value]
+* **Full Name:** Set Variable
+* **Description:** Sets the variables value.
+* **Version:** 2026.3
+
+### VRM [variable name] [operation] [number]
+* **Full Name:** Variable Math
+* **Description:** Performs a mathematical operation on a variable and sets the variable to the result. Supported operations are `add`, `sub`, `mul` and `div`.
+* **Version:** 2026.3
+
+---
+
 ## 🚀 Advanced Logic
 Tools to bypass hardware limitations and create complex behaviors.
 
