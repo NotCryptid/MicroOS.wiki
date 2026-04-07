@@ -3,11 +3,6 @@ This page contains some semi confirmed features from the next few updates.
 
 # MicroOS
 
-## 0.1.1
-- Themes
-
-Estimated Release Date: April
-
 ## 0.1.2
 - Write app
 - NanoSDK 2026.2
