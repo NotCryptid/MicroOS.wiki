@@ -157,6 +157,12 @@ Commands for managing list-based graphical interfaces.
 * **Description:** Creates a blank ListGUI.
 * **Version:** 2026.1
 
+### CLG [Preset]
+* **Full Name:** Create ListGUI
+* **Description:** Creates a blank ListGUI with a size and position preset.
+* **Available Parameters:** `ful` (fullscreen), `scl` (scroll)
+* **Version:** 2026.2
+
 ### LGP [X] [Y]
 * **Full Name:** ListGUI Position
 * **Description:** Defines position (0,0 top left to 160,120 bottom right).
