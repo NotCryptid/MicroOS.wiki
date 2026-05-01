@@ -19,6 +19,5 @@ Estimated Release Date: Late 2026
 
 ## 2026.2
 - Force Dark/Light Mode in ListGUI
-- Fullscreen parameter in CLG
 - Fullscreen + Scroll Bar parameter in CLG
 - Scroll Bar support
