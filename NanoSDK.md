@@ -209,6 +209,11 @@ Commands for managing list-based graphical interfaces.
 * **Available Parameters:** `d` (dark), `l` (light), `m` (match system)
 * **Version:** 2026.2
 
+### LSB [on/off]
+* **Full Name:** ListGUI Scroll Bar
+* **Description:** Enables/Disables scroll bar.
+* **Version:** 2026.2
+
 ---
 
 ## 📻 Radio Commands
