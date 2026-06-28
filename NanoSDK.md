@@ -203,6 +203,12 @@ Commands for managing list-based graphical interfaces.
 * **Description:** Sets highlight mode (`off`, `auto`, or a specific number).
 * **Version:** 2026.1
 
+### LGT [Theme]
+* **Full Name:** ListGUI Theme
+* **Description:** Sets the theme of the ListGUI.
+* **Available Parameters:** `d` (dark), `l` (light), `m` (match system)
+* **Version:** 2026.2
+
 ---
 
 ## 📻 Radio Commands
