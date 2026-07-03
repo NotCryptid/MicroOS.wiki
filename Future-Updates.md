@@ -3,13 +3,9 @@ This page contains some semi confirmed features from the next few updates.
 
 # MicroOS
 
-## 0.1.2
-- Write app
-- NanoSDK 2026.2
-
 Estimated Release Date: June/July
 
-## 0.1.3 / 0.2.0 (idk yet)
+## 0.3.0 (idk yet)
 - Device Info in settings
 - NanoFS Improvements
 
