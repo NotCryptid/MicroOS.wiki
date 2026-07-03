@@ -3,6 +3,7 @@ This page talks about the different precompiled builds of MicroOS and their appl
 
 # Modern Versions
 Every device and its compatible build is listed in the table below
+
 ## Build Compatibility Table
 | Vendor             | Product                       | Group        | Compatible File      |
 |--------------------|-------------------------------|--------------|----------------------|
@@ -10,23 +11,30 @@ Every device and its compatible build is listed in the table below
 | Adafruit           | PyBadge LC                    | D5           | MicroOS-D5.uf2       |
 | Adafruit           | EdgeBadge                     | D5           | MicroOS-D5.uf2       |
 | Adafruit           | PyGamer                       | D5           | MicroOS-D5.uf2       |
-| ELECFREAKS         | Retro Arcade for Education³⁴  | F4           | MicroOS-F4.uf2       |
+| Calliope           | Calliope GameKit Shield³      | F5           | MicroOS-F5.hex.      |
+| ELECFREAKS         | Retro Arcade for Education    | F4           | MicroOS-F4.uf2       |
 | ELECFREAKS         | micro:bit Retro Shield        | micro:bit v2 | MicroOS-microbit.hex |
+| ELECFREAKS         | micro:bit Arcade Pro³⁴        | micro:bit v2 | MicroOS-microbit.hex |
+| Forward Education  | CodeCTRL                      | micro:bit v2 | MicroOS-microbit.hex |
 | GHI                | BrainPad Arcade               | F4           | MicroOS-F4.uf2       |
 | iCShop             | micro:bit Game:Bit Shield     | micro:bit v2 | MicroOS-microbit.hex |
 | Kitronik           | ARCADE                        | D5           | MicroOS-D5.uf2       |
-| Kitronik           | ARCADE Max³                   | D5           | MicroOS-D5.uf2       |
+| Kitronik           | ARCADE Max                    | D5           | MicroOS-D5.uf2       |
 | Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex |
 | KittenBot          | Meowbit                       | F4           | MicroOS-F4.uf2       |
-| KittenBot          | Newbit Arcade Shield²³⁴       | micro:bit v2 | MicroOS-microbit.hex |
-| Microchip          | D5³                           | D5c          | MicroOS-D5c.uf2¹     |
+| KittenBot          | Newbit Arcade Shield²         | micro:bit v2 | MicroOS-microbit.hex |
+| Microchip          | D5                            | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
-| Nordic             | N3³                           | N3           | MicroOS-N3.hex¹      |
+| Nordic             | N3                            | N3           | MicroOS-N3.hex¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
-| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²³⁴  | R2           | MicroOS-R2.zip¹      |
-| Raspberry Pi       | Pi Zero³                      | pi0          | binary.js¹           |
-| STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
+| Raspberry Pi       | RP2040 / Pi Pico (RP2040)²⁴   | R2           | MicroOS-R2.zip¹      |
+| Raspberry Pi       | Pi Zero                       | pi0          | binary.js¹           |
+| STMicroelectronics | F4                            | F4xx         | MicroOS-F4xx.uf2¹    |
 | TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
+| TomatoCube         | TomatoCube Arcade Console     | R2           | MicroOS-R2.zip       |
+| TomatoCube         | TomatoCube Display Shield     | micro:bit v2 | MicroOS-microbit.hex |
+
+---
 
 ¹ - Requires custom firmware beforehand
 
