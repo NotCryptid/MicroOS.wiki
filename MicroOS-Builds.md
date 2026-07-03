@@ -25,13 +25,13 @@ Every device and its compatible build is listed in the table below
 | KittenBot          | Newbit Arcade Shield²         | micro:bit v2 | MicroOS-microbit.hex |
 | Microchip          | D5                            | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
-| Nordic             | N3                            | N3           | MicroOS-N3.hex¹      |
+| Nordic             | N3³                           | N3           | MicroOS-N3.hex¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
 | Raspberry Pi       | RP2040 / Pi Pico (RP2040)²⁴   | R2           | MicroOS-R2.zip¹      |
 | Raspberry Pi       | Pi Zero                       | pi0          | binary.js¹           |
-| STMicroelectronics | F4                            | F4xx         | MicroOS-F4xx.uf2¹    |
+| STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
 | TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
-| TomatoCube         | TomatoCube Arcade Console     | R2           | MicroOS-R2.zip       |
+| TomatoCube         | TomatoCube Arcade Console³    | R2           | MicroOS-R2.zip       |
 | TomatoCube         | TomatoCube Display Shield     | micro:bit v2 | MicroOS-microbit.hex |
 
 ---
