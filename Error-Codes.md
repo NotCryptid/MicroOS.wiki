@@ -13,6 +13,7 @@ On this page you can find every error code that can occur in MicroOS
 * 110 - Invalid file name
 * 111 - Invalid file extension
 * 112 - File with identical name already exists
+* 113 - Not enough storage to save changes
 # 200 Error codes - System
 * 201 - Requested process missing
 * 202 - Requested sprite missing
