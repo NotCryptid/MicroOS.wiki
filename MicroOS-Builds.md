@@ -9,7 +9,7 @@ Every device and its compatible build is listed in the table below
 |--------------------|-------------------------------|--------------|----------------------|
 | Adafruit           | PyBadge                       | D5           | MicroOS-D5.uf2       |
 | Adafruit           | PyBadge LC                    | D5           | MicroOS-D5.uf2       |
-| Adafruit           | EdgeBadge                     | D5           | MicroOS-D5.uf2       |
+| Adafruit           | EdgeBadge³                    | D5           | MicroOS-D5.uf2       |
 | Adafruit           | PyGamer                       | D5           | MicroOS-D5.uf2       |
 | Calliope           | Calliope GameKit Shield³      | F5           | MicroOS-F5.hex       |
 | ELECFREAKS         | Retro Arcade for Education    | F4           | MicroOS-F4.uf2       |
@@ -23,7 +23,7 @@ Every device and its compatible build is listed in the table below
 | Kitronik           | Kitronik Arcade for micro:bit | micro:bit v2 | MicroOS-microbit.hex |
 | KittenBot          | Meowbit                       | F4           | MicroOS-F4.uf2       |
 | KittenBot          | Newbit Arcade Shield²         | micro:bit v2 | MicroOS-microbit.hex |
-| Microchip          | D5                            | D5c          | MicroOS-D5c.uf2¹     |
+| Microchip          | D5³                           | D5c          | MicroOS-D5c.uf2¹     |
 | MyRobotTime (MRT)  | MRT Game Maker Kit            | F4           | MicroOS-F4.uf2       |
 | Nordic             | N3³                           | N3           | MicroOS-N3.hex¹      |
 | Ovobot             | Xtron Pro                     | F4           | MicroOS-F4.uf2       |
