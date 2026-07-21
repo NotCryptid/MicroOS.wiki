@@ -118,26 +118,26 @@ Tools to bypass hardware limitations and register background event handlers.
 
 ### [string]:BLW
 * **Full Name:** Below
-* **Description:** Allows writing longer commands/strings by extending to the line below (bypasses the 36-character limit)[cite: 1].
+* **Description:** Allows writing longer commands/strings by extending to the line below (bypasses the 36-character limit).
 * **Version:** 2026.1
 
 ### LOP :BLW
 * **Full Name:** Loop Below
-* **Description:** Creates a conditional loop[cite: 1]. Expects an `IFB` condition on the line immediately following it (e.g., `IFB btn btna dwn`)[cite: 1]. Runs continuously until the condition evaluates to false[cite: 2].
+* **Description:** Creates a conditional loop. Expects an `IFB` condition on the line immediately following it (e.g., `IFB btn btna dwn`). Runs continuously until the condition evaluates to false.
 * **Version:** 2026.1
 
 ### WHN [condition_type] [parameters...]
 * **Full Name:** When
-* **Description:** Registers an **asynchronous background event listener**[cite: 2]. During initial execution, NanoSDK skips past `WHN` blocks[cite: 2]. Once registered, the runtime checks these blocks continuously in the background whenever the condition evaluates to true[cite: 2].
+* **Description:** Registers an **asynchronous background event listener**. During initial execution, NanoSDK skips past `WHN` blocks. Once registered, the runtime checks these blocks continuously in the background whenever the condition evaluates to true.
 * **Supported Conditions:**
-  * `WHN sel [1-based index]`: Triggers when specified ListGUI menu option is selected (`001` = 1st item, `002` = 2nd item)[cite: 2].
-  * `WHN btn [button] [state]`: Triggers on button state (`btna`, `btnb`, `dpdu`, `dpdd`, `dpdl`, `dpdr` with state `dwn`/`ndn`)[cite: 1, 2].
-  * `WHN var [variable] [cmp] [value]`: Triggers on variable comparison (`eql`, `mor`, `les`, `moe`, `loe`)[cite: 1, 2].
+  * `WHN sel [1-based index]`: Triggers when specified ListGUI menu option is selected (`001` = 1st item, `002` = 2nd item).
+  * `WHN btn [button] [state]`: Triggers on button state (`btna`, `btnb`, `dpdu`, `dpdd`, `dpdl`, `dpdr` with state `dwn`/`ndn`).
+  * `WHN var [variable] [cmp] [value]`: Triggers on variable comparison (`eql`, `mor`, `les`, `moe`, `loe`).
 * **Version:** 2026.1
 
 ### WHN end
 * **Full Name:** When End
-* **Description:** Closes off a `WHN` event listener block[cite: 2].
+* **Description:** Closes off a `WHN` event listener block.
 * **Version:** 2026.1
 
 ---
@@ -159,61 +159,61 @@ Commands for managing list-based graphical interfaces.
 
 ### CLG [preset]
 * **Full Name:** Create ListGUI
-* **Description:** Initializes a ListGUI menu[cite: 1]. Optional presets:
-  * *(None)*: Uses manual dimensions or system defaults ($X: 80, Y: 58, W: 160, H: 97$)[cite: 1, 2].
-  * `ful`: Fullscreen preset ($X: 80, Y: 58, W: 160, H: 97$)[cite: 1, 2].
-  * `scl`: Scrollable preset ($X: 76, Y: 58, W: 151, H: 97$)[cite: 1, 2].
-* **Version:** 2026.2[cite: 1]
+* **Description:** Initializes a ListGUI menu. Optional presets:
+  * *(None)*: Uses manual dimensions or system defaults ($X: 80, Y: 58, W: 160, H: 97$).
+  * `ful`: Fullscreen preset ($X: 80, Y: 58, W: 160, H: 97$).
+  * `scl`: Scrollable preset ($X: 76, Y: 58, W: 151, H: 97$).
+* **Version:** 2026.2
 
 ### LGP [X] [Y]
 * **Full Name:** ListGUI Position
-* **Description:** Sets the center position of the ListGUI menu on screen[cite: 2].
+* **Description:** Sets the center position of the ListGUI menu on screen.
 * **Version:** 2026.1
 
 ### LGD [Width] [Height]
 * **Full Name:** ListGUI Dimensions
-* **Description:** Sets width and height dimensions of the ListGUI menu[cite: 2].
+* **Description:** Sets width and height dimensions of the ListGUI menu.
 * **Version:** 2026.1
 
 ### LGO str[Amount]
 * **Full Name:** ListGUI Options
-* **Description:** Populates menu options from strings listed directly below the command[cite: 1].
+* **Description:** Populates menu options from strings listed directly below the command.
 * **Version:** 2026.1
 
 ### LGS [Index] [Value]
 * **Full Name:** ListGUI Set
-* **Description:** Overwrites item text at the specified **0-based index** (`000` = 1st item)[cite: 1, 2].
+* **Description:** Overwrites item text at the specified **0-based index** (`000` = 1st item).
 * **Version:** 2026.1
 
 ### LGV [Index] [Variable]
 * **Full Name:** ListGUI Value
-* **Description:** Reads item text at specified **0-based index** (`000` = 1st item) into target variable[cite: 1, 2].
+* **Description:** Reads item text at specified **0-based index** (`000` = 1st item) into target variable.
 * **Version:** 2026.1
 
 ### LGR [Index]
 * **Full Name:** ListGUI Remove
-* **Description:** Removes menu item at specified **0-based index** (`000` = 1st item)[cite: 1, 2].
+* **Description:** Removes menu item at specified **0-based index** (`000` = 1st item).
 * **Version:** 2026.1
 
 ### DLG
 * **Full Name:** Destroy ListGUI
-* **Description:** Clears items and destroys active ListGUI interface element[cite: 2].
+* **Description:** Clears items and destroys active ListGUI interface element.
 * **Version:** 2026.1
 
 ### LGH [Mode]
 * **Full Name:** ListGUI Highlight
-* **Description:** Sets item selection mode (`off`, `auto`, or explicit 0-based index)[cite: 1, 2].
+* **Description:** Sets item selection mode (`off`, `auto`, or explicit 0-based index).
 * **Version:** 2026.1
 
 ### LGT [Theme]
 * **Full Name:** ListGUI Theme
-* **Description:** Sets ListGUI color theme (`d` for dark, `l` for light, `m` for match system theme)[cite: 1, 2].
-* **Version:** 2026.2[cite: 1]
+* **Description:** Sets ListGUI color theme (`d` for dark, `l` for light, `m` for match system theme).
+* **Version:** 2026.2
 
 ### LSB [on/off]
 * **Full Name:** ListGUI Scroll Bar
-* **Description:** Toggles visibility of the scroll bar indicator (`on`/`off`)[cite: 1, 2].
-* **Version:** 2026.2[cite: 1]
+* **Description:** Toggles visibility of the scroll bar indicator (`on`/`off`).
+* **Version:** 2026.2
 
 ---
 
