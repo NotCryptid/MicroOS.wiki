@@ -31,7 +31,7 @@ Every device and its compatible build is listed in the table below
 | Raspberry Pi       | Pi Zero                       | pi0          | binary.js¹           |
 | STMicroelectronics | F4³                           | F4xx         | MicroOS-F4xx.uf2¹    |
 | TinkerGen          | GameGo                        | F4           | MicroOS-F4.uf2       |
-| TomatoCube         | TomatoCube Arcade Console³    | R2           | MicroOS-R2.zip       |
+| TomatoCube         | TomatoCube Arcade Console³    | R2           | MicroOS-R2.uf2       |
 | TomatoCube         | TomatoCube Display Shield     | micro:bit v2 | MicroOS-microbit.hex |
 
 ---
