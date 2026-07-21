@@ -3,8 +3,8 @@ This page contains some semi confirmed features from the next few updates.
 
 # MicroOS
 
-## 0.3.0 (idk yet)
-- Device Info in settings
-- NanoFS Improvements
+## 0.3.1
+- Resource Monitor for microbit
+- More code cleanup
 
-Estimated Release Date: Late 2026
+Estimated Release Date: 2026
