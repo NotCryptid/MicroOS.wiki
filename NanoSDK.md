@@ -250,53 +250,26 @@ Compiling a NanoSDK app is simple:
 ---
 
 ## 📚 Examples
-* **Version:** 2026.1
+* **Version:** 2026.2
 This is an example of a simple counter app thing.
 
 ```ruby
 DAN Counter
 DAI default
-ASM zero
+ASM main
 TXP 020
-CLG
-LGD 160 097
-LGP 080 058
+CLG ful
 LGH auto
 LGO str3
 Count: 0
 Add
 Reset
-LOP inf
-IFB var ASM eql zero
 WHN sel 002
-ASM one
 LGS 000 Count: 1
 WHN end
 WHN sel 003
-ASM zero
 LGS 000 Count: 0
 WHN end
-IFB els
-IFB var ASM eql one
-WHN sel 002
-ASM two
-LGS 000 Count: 2
-WHN end
-WHN sel 003
-ASM zero
-LGS 000 Count: 0
-WHN end
-IFB els
-IFB var ASM eql two
-WHN sel 002
-ASM three
-LGS 000 Count: 3
-WHN end
-WHN sel 003
-ASM zero
-LGS 000 Count: 0
-WHN end
-IFB end
-IFB end
-IFB end
+LOP inf
 LOP end
+```
