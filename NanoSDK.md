@@ -19,31 +19,31 @@ NanoSDK is the software that allows you to create MicroOS applications locally u
 ---
 
 ## 📋 Basic Commands
-Basic commands are the bare-bone features of NanoSDK, often required for the app to function.
+Basic commands are the bare-bones features of NanoSDK, often required for the app to function.
 
 ### DAN [name]
 * **Full Name:** Define Application Name
-* **Description:** Defines the application name listed in the library and title bar, has to be put in the first line.
+* **Description:** Defines the application name listed in the library and title bar. Must be placed on the **first line**.
 * **Version:** 2026.1
 
 ### DAI [asset name]
 * **Full Name:** Define Application Icon
-* **Description:** Defines the application icon displayed in the library, has to be put in the second line. In case of not having an icon asset the name can be set to `default` in order to use the default MicroOS application icon.
+* **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set to `default` to use the default MicroOS application icon.
 * **Version:** 2026.1
 
 ### ASM [name]
 * **Full Name:** Application Submenu
-* **Description:** Defines the application submenu. An app cannot function without the submenu being defined in the third line.
+* **Description:** Defines the application submenu. Must be defined on the **third line**. Can also be called later in code to dynamically change submenus.
 * **Version:** 2026.1
 
 ### TXP [x position]
 * **Full Name:** Title X Position
-* **Description:** Defined the application title x position. An app cannot function without the title x position being defined in the fourth line.
+* **Description:** Defines the application title X position. Must be defined on the **fourth line**.
 * **Version:** 2026.1
 
 ### PRN [string]
 * **Full Name:** Print
-* **Description:** Displays a pop up window with the inputted string.
+* **Description:** Displays a pop-up window with the inputted string.
 * **Version:** 2026.1
 
 ### END [error]
@@ -114,31 +114,30 @@ Variables let you store information for later reuse.
 ---
 
 ## 🚀 Advanced Logic
-Tools to bypass hardware limitations and create complex behaviors.
+Tools to bypass hardware limitations and register background event handlers.
 
 ### [string]:BLW
 * **Full Name:** Below
-* **Description:** Allows writing longer commands/strings by extending to the line below (works around the 36-character limit).
+* **Description:** Allows writing longer commands/strings by extending to the line below (bypasses the 36-character limit)[cite: 1].
 * **Version:** 2026.1
 
 ### LOP :BLW
 * **Full Name:** Loop Below
-* **Description:** Allows adding an `IFB` parameter to a loop to keep it running until the condition is met.
+* **Description:** Creates a conditional loop[cite: 1]. Expects an `IFB` condition on the line immediately following it (e.g., `IFB btn btna dwn`)[cite: 1]. Runs continuously until the condition evaluates to false[cite: 2].
 * **Version:** 2026.1
 
-### WHN [action] [type] [value] [additional]
+### WHN [condition_type] [parameters...]
 * **Full Name:** When
-* **Description:** Triggers whenever the requirement is met. Identical to `IFB` logic.
+* **Description:** Registers an **asynchronous background event listener**[cite: 2]. During initial execution, NanoSDK skips past `WHN` blocks[cite: 2]. Once registered, the runtime checks these blocks continuously in the background whenever the condition evaluates to true[cite: 2].
+* **Supported Conditions:**
+  * `WHN sel [1-based index]`: Triggers when specified ListGUI menu option is selected (`001` = 1st item, `002` = 2nd item)[cite: 2].
+  * `WHN btn [button] [state]`: Triggers on button state (`btna`, `btnb`, `dpdu`, `dpdd`, `dpdl`, `dpdr` with state `dwn`/`ndn`)[cite: 1, 2].
+  * `WHN var [variable] [cmp] [value]`: Triggers on variable comparison (`eql`, `mor`, `les`, `moe`, `loe`)[cite: 1, 2].
 * **Version:** 2026.1
 
 ### WHN end
 * **Full Name:** When End
-* **Description:** Closes off the When Bracket.
-* **Version:** 2026.1
-
-### IFB els
-* **Full Name:** IF Bracket Else
-* **Description:** Inserted between `IFB` and `IFB end` for code to run when the initial condition is not met.
+* **Description:** Closes off a `WHN` event listener block[cite: 2].
 * **Version:** 2026.1
 
 ---
@@ -152,67 +151,69 @@ Tools to bypass hardware limitations and create complex behaviors.
 ## 📃 ListGUI Commands
 Commands for managing list-based graphical interfaces.
 
-### CLG
-* **Full Name:** Create ListGUI
-* **Description:** Creates a blank ListGUI.
-* **Version:** 2026.1
+> [!Important]
+> ### 🔢 Indexing Rules
+> NanoSDK uses two different indexing systems depending on the command:
+> * **Item Data Commands (`LGS`, `LGV`, `LGR`):** Use **0-based indexing**. The first menu item is index `000`, the second is `001`, and so on.
+> * **Selection Events (`WHN sel`):** Uses **1-based indexing**. Option `001` targets the first menu item, `002` targets the second menu item, etc.
 
-### CLG [Preset]
+### CLG [preset]
 * **Full Name:** Create ListGUI
-* **Description:** Creates a blank ListGUI with a size and position preset.
-* **Available Parameters:** `ful` (fullscreen), `scl` (scroll)
-* **Version:** 2026.2
+* **Description:** Initializes a ListGUI menu[cite: 1]. Optional presets:
+  * *(None)*: Uses manual dimensions or system defaults ($X: 80, Y: 58, W: 160, H: 97$)[cite: 1, 2].
+  * `ful`: Fullscreen preset ($X: 80, Y: 58, W: 160, H: 97$)[cite: 1, 2].
+  * `scl`: Scrollable preset ($X: 76, Y: 58, W: 151, H: 97$)[cite: 1, 2].
+* **Version:** 2026.2[cite: 1]
 
 ### LGP [X] [Y]
 * **Full Name:** ListGUI Position
-* **Description:** Defines position (0,0 top left to 160,120 bottom right).
+* **Description:** Sets the center position of the ListGUI menu on screen[cite: 2].
 * **Version:** 2026.1
 
-### LGD [X] [Y]
+### LGD [Width] [Height]
 * **Full Name:** ListGUI Dimensions
-* **Description:** Defines the dimensions of a ListGUI.
+* **Description:** Sets width and height dimensions of the ListGUI menu[cite: 2].
 * **Version:** 2026.1
 
 ### LGO str[Amount]
 * **Full Name:** ListGUI Options
-* **Description:** Sets the options with strings listed below the command.
+* **Description:** Populates menu options from strings listed directly below the command[cite: 1].
 * **Version:** 2026.1
 
 ### LGS [Index] [Value]
 * **Full Name:** ListGUI Set
-* **Description:** Sets the chosen index to the chosen value.
+* **Description:** Overwrites item text at the specified **0-based index** (`000` = 1st item)[cite: 1, 2].
 * **Version:** 2026.1
 
 ### LGV [Index] [Variable]
 * **Full Name:** ListGUI Value
-* **Description:** Sets the defined variable to the value at the chosen index.
+* **Description:** Reads item text at specified **0-based index** (`000` = 1st item) into target variable[cite: 1, 2].
 * **Version:** 2026.1
 
 ### LGR [Index]
 * **Full Name:** ListGUI Remove
-* **Description:** Removes the value at the specified index.
+* **Description:** Removes menu item at specified **0-based index** (`000` = 1st item)[cite: 1, 2].
 * **Version:** 2026.1
 
 ### DLG
 * **Full Name:** Destroy ListGUI
-* **Description:** Deletes the ListGUI.
+* **Description:** Clears items and destroys active ListGUI interface element[cite: 2].
 * **Version:** 2026.1
 
 ### LGH [Mode]
 * **Full Name:** ListGUI Highlight
-* **Description:** Sets highlight mode (`off`, `auto`, or a specific number).
+* **Description:** Sets item selection mode (`off`, `auto`, or explicit 0-based index)[cite: 1, 2].
 * **Version:** 2026.1
 
 ### LGT [Theme]
 * **Full Name:** ListGUI Theme
-* **Description:** Sets the theme of the ListGUI.
-* **Available Parameters:** `d` (dark), `l` (light), `m` (match system)
-* **Version:** 2026.2
+* **Description:** Sets ListGUI color theme (`d` for dark, `l` for light, `m` for match system theme)[cite: 1, 2].
+* **Version:** 2026.2[cite: 1]
 
 ### LSB [on/off]
 * **Full Name:** ListGUI Scroll Bar
-* **Description:** Enables/Disables scroll bar.
-* **Version:** 2026.2
+* **Description:** Toggles visibility of the scroll bar indicator (`on`/`off`)[cite: 1, 2].
+* **Version:** 2026.2[cite: 1]
 
 ---
 
