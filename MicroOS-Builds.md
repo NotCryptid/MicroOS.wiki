@@ -9,8 +9,8 @@ Every device and its compatible build is listed in the table below
 |--------------------|-------------------------------|--------------|----------------------|
 | Adafruit           | PyBadge                       | D5           | MicroOS-D5.uf2       |
 | Adafruit           | PyBadge LC                    | D5           | MicroOS-D5.uf2       |
-| Adafruit           | EdgeBadge³                    | D5           | MicroOS-D5.uf2       |
-| Adafruit           | PyGamer                       | D5           | MicroOS-D5.uf2       |
+| Adafruit           | EdgeBadge                     | D5           | MicroOS-D5.uf2       |
+| Adafruit           | PyGamer³                      | D5           | MicroOS-D5.uf2       |
 | Calliope           | Calliope GameKit Shield³      | F5           | MicroOS-F5.hex       |
 | ELECFREAKS         | Retro Arcade for Education    | F4           | MicroOS-F4.uf2       |
 | ELECFREAKS         | micro:bit Retro Shield        | micro:bit v2 | MicroOS-microbit.hex |
