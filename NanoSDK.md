@@ -59,7 +59,7 @@ Basic logic mostly revolves around the `IFB` and `LOP` systems.
 ### IFB var [variable name] [comparison type] [comparison value]
 * **Full Name:** If Bracket Variable
 * **Description:** Triggers code if the variable condition is met (`eql`, `mor`, `les`, `moe`, `loe`).
-* **Version:** 2026.1
+* **Version:** 2026.3
 
 ### IFB btn [button] [button state]
 * **Full Name:** If Bracket Button
@@ -69,7 +69,7 @@ Basic logic mostly revolves around the `IFB` and `LOP` systems.
 ### IFB spr [variable] [comparison type] [comparison value]
 * **Full Name:** If Bracket Sprite
 * **Description:** Similar to `IFB var` but checks sprite data: `psx`, `psy`, `psz`, `vsb`. Includes `tch` for touch detection.
-* **Version:** 2026.1
+* **Version:** 2027.1
 
 ### IFB end
 * **Full Name:** If bracket end
@@ -111,6 +111,23 @@ Variables let you store information for later reuse.
 * **Description:** Performs a mathematical operation on a variable and sets the variable to the result. Supported operations are `add`, `sub`, `mul` and `div`.
 * **Version:** 2026.3
 
+### VCJ [variable name] [text or variable]
+* **Full Name:** Variable Content Join
+* **Description:** Appends a string (or the value of another variable) onto the end of a variable, and sets the variable to the result. The second parameter is not padded or wrapped in quotes — just write the text directly, or a variable reference.
+* **Example:**
+  ```ruby
+  DVR greeting Hello
+  VCJ greeting  World
+  ```
+  Sets `greeting` to `Hello World`.
+* **Version:** 2026.4
+
+### 🔗 Variable Referencing (`!VARIABLE_NAME!`)
+* **Description:** Any command that accepts a string or value can reference a variable's current value using `!VARIABLE_NAME!`.
+  * **Inside a string:** wrap the name in `!` on both sides, e.g. `PRN Score: !score!` prints the live value of `score` inside the text.
+  * **In place of a value:** when the entire parameter is just the variable reference, the closing `!` can be omitted, e.g. `SVR total !score`.
+* **Version:** 2026.4
+
 ---
 
 ## 🚀 Advanced Logic
@@ -144,7 +161,7 @@ Tools to bypass hardware limitations and register background event handlers.
 
 ## 👾 Sprite Commands
 * **Status:** Work in progress
-* **Version:** 2026.1
+* **Version:** 2027.1
 
 ---
 
@@ -187,8 +204,8 @@ Commands for managing list-based graphical interfaces.
 
 ### LGV [Index] [Variable]
 * **Full Name:** ListGUI Value
-* **Description:** Reads item text at specified **0-based index** (`000` = 1st item) into target variable.
-* **Version:** 2026.1
+* **Description:** Writes item text at specified **0-based index** (`000` = 1st item) to target variable.
+* **Version:** 2026.3
 
 ### LGR [Index]
 * **Full Name:** ListGUI Remove
@@ -219,19 +236,19 @@ Commands for managing list-based graphical interfaces.
 
 ## 📻 Radio Commands
 * **Status:** Work in progress
-* **Version:** 2026.1
+* **Version:** 2027.1
 
 ---
 
 ## 🔌 Device Management Commands
 * **Status:** Work in progress
-* **Version:** 2026.1
+* **Version:** 2027.1
 
 ---
 
 ## 🎨 Assets
 * **Status:** Work in progress
-* **Version:** 2026.1
+* **Version:** 2026.4
 
 ---
 
@@ -246,12 +263,12 @@ Compiling a NanoSDK app is simple:
 
 ## ⚡ Optimizations
 * **Status:** Work in progress
-* **Version:** 2026.1
+* **Version:** 2026.4
 
 ---
 
 ## 📚 Examples
-* **Version:** 2026.2
+* **Version:** 2026.3
 This is an example of a simple counter app thing.
 
 ```ruby
@@ -259,16 +276,19 @@ DAN Counter
 DAI default
 ASM main
 TXP 020
+DVR count 0
 CLG ful
 LGH auto
 LGO str3
-Count: 0
+Count: !count!
 Add
 Reset
 WHN sel 002
-LGS 000 Count: 1
+VRM count add 1
+LGS 000 Count: !count!
 WHN end
 WHN sel 003
+SVR count 0
 LGS 000 Count: 0
 WHN end
 LOP inf
