@@ -311,7 +311,7 @@ This is an example of a simple counter app thing.
 
 ```ruby
 DAN Counter
-DAI default
+DAI counter.wrt
 ASM main
 TXP 020
 DVR count 0
