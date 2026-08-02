@@ -28,7 +28,7 @@ Basic commands are the bare-bones features of NanoSDK, often required for the ap
 
 ### DAI [asset name]
 * **Full Name:** Define Application Icon
-* **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set it to `default` to use the default MicroOS application icon. To define an asset set the parameter to the name of a write file containing an icon **WITH** the file extension.
+* **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set it to `default` to use the default MicroOS application icon. To define an asset set the parameter to the name of a write file containing an icon **WITH** the file extension. To learn how to create assets refer to the [Creating Assets Section](https://github.com/NotCryptid/MicroOS/wiki/NanoSDK#-creating-assets)
 * **Version:** 2026.3 (Required in earlier versions with default parameter)
 
 ### ASM [name]
