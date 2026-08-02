@@ -131,6 +131,9 @@ DDEEEEDD
 DDDDDDDD
 0DDDDDD0
 ```
+
+---
+
 ## 🧮 Variables
 Variables let you store information for later reuse.
 
