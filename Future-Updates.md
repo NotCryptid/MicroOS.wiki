@@ -9,3 +9,8 @@ This page contains some semi confirmed features from the next few updates.
 - Custom print/soft error box
 - Paint app
 - More efficient NanoSDK compiler
+- Undo/Redo
+- Calculator app
+- Global clipboard
+- Minimizing apps
+- Sleep mode?
