@@ -29,7 +29,7 @@ Basic commands are the bare-bones features of NanoSDK, often required for the ap
 ### DAI [asset name]
 * **Full Name:** Define Application Icon
 * **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set to `default` to use the default MicroOS application icon.
-* **Version:** 2026.1
+* **Version:** 2026.3 (Required in earlier versions with default parameter)
 
 ### ASM [name]
 * **Full Name:** Application Submenu
