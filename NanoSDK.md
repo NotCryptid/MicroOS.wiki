@@ -103,7 +103,7 @@ To create an icon you use the Write app and write hexadecimal numbers that corre
 The hexadecimal numbers correspond to the following colors.
 ```
 0 = Transparency
-1 = #32008F
+1 = #FFFFFF
 2 = #590094
 3 = #7A00B3
 4 = #0148EF
@@ -114,10 +114,11 @@ The hexadecimal numbers correspond to the following colors.
 9 = #EF9EFF
 A = #FF00AE
 B = #FFAE00
-C = #FFFFFF
+C = #32008F
 D = #969696
 E = #373737
 F = #000000
+
 ```
 
 ### Example App Icon (8x8)
