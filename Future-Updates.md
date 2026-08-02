@@ -4,8 +4,8 @@ This page contains some semi confirmed features from the next few updates.
 # MicroOS
 
 ## Some time in the future
-Custom on screen keyboard
-NanoSDK 2027.1
-Custom print/soft error box
-Paint app
-More efficient NanoSDK compiler
+- Custom on screen keyboard
+- NanoSDK 2027.1
+- Custom print/soft error box
+- Paint app
+- More efficient NanoSDK compiler
