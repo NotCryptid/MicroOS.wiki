@@ -28,7 +28,7 @@ Basic commands are the bare-bones features of NanoSDK, often required for the ap
 
 ### DAI [asset name]
 * **Full Name:** Define Application Icon
-* **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set to `default` to use the default MicroOS application icon.
+* **Description:** Defines the application icon displayed in the library. Must be placed on the **second line**. In case of not having an icon asset, set it to `default` to use the default MicroOS application icon. To define an asset set the parameter to the name of a write file containing an icon **WITH** the file extension.
 * **Version:** 2026.3 (Required in earlier versions with default parameter)
 
 ### ASM [name]
@@ -93,6 +93,44 @@ Basic logic mostly revolves around the `IFB` and `LOP` systems.
 
 ---
 
+## 🎨 Creating Assets
+Assets let you add visual spice to your application and let you set its icon in the Library.
+
+### The Basics
+To create an icon you use the Write app and write hexadecimal numbers that correspond to colors with each line corresponding to a row of pixels.
+
+### Palette
+The hexadecimal numbers correspond to the following colors.
+```
+0 = Transparency
+1 = #32008F
+2 = #590094
+3 = #7A00B3
+4 = #0148EF
+5 = #0091FF
+6 = #803D00
+7 = #B67CFE
+8 = #008033
+9 = #EF9EFF
+A = #FF00AE
+B = #FFAE00
+C = #FFFFFF
+D = #969696
+E = #373737
+F = #000000
+```
+
+### Example App Icon (8x8)
+```
+0DDDDDD0
+DDDDDDDD
+DDEEEEDD
+DDEDDEDD
+DDEDDEDD
+DDEEEEDD
+DDDDDDDD
+0DDDDDD0
+```
 ## 🧮 Variables
 Variables let you store information for later reuse.
 
