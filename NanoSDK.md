@@ -161,13 +161,13 @@ Variables let you store information for later reuse.
   VCJ greeting  World
   ```
   Sets `greeting` to `Hello World`.
-* **Version:** 2026.4
+* **Version:** 2026.3
 
 ### 🔗 Variable Referencing (`!VARIABLE_NAME!`)
 * **Description:** Any command that accepts a string or value can reference a variable's current value using `!VARIABLE_NAME!`.
   * **Inside a string:** wrap the name in `!` on both sides, e.g. `PRN Score: !score!` prints the live value of `score` inside the text.
   * **In place of a value:** when the entire parameter is just the variable reference, the closing `!` can be omitted, e.g. `SVR total !score`.
-* **Version:** 2026.4
+* **Version:** 2026.3
 
 ---
 
