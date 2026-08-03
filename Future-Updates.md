@@ -14,3 +14,4 @@ This page contains some semi confirmed features from the next few updates.
 - Global clipboard
 - Minimizing apps
 - Sleep mode?
+- Companion PC app?
