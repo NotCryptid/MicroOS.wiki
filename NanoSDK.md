@@ -1,6 +1,7 @@
 # NanoSDK Documentation
 
----
+> [!Tip]
+> If you're using a Micro:bit and have access to a desktop computer you should check out the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=Cryptid.nanosdk-vscode) which bypasses all limitations of MicroOS.
 
 ## 📝 Introduction
 NanoSDK is the software that allows you to create MicroOS applications locally using the NanoCode App built into every stock MicroOS installation. In this guide, you'll learn about different commands, basic and advanced logic, compiling, and optimizations.
