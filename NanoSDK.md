@@ -1,4 +1,7 @@
-# NanoSDK Documentation - 2027.1+
+# NanoSDK Documentation - 2027.x
+
+> [!Important]
+> Apps compiled with an earlier version of NanoSDK will not run on NanoSDK Runtime 2027.x
 
 > [!Tip]
 > If you're using a Micro:bit and have access to a desktop computer you should check out the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=Cryptid.nanosdk-vscode) which bypasses all limitations of MicroOS.
