@@ -202,12 +202,6 @@ Tools to bypass hardware limitations and register background event handlers.
 
 ---
 
-## 👾 Sprite Commands
-* **Status:** Work in progress
-* **Version:** 2027.1
-
----
-
 ## 📃 ListGUI Commands
 Commands for managing list-based graphical interfaces.
 
@@ -275,23 +269,6 @@ Commands for managing list-based graphical interfaces.
 * **Description:** Toggles visibility of the scroll bar indicator (`on`/`off`).
 * **Version:** 2026.2
 
----
-
-## 📻 Radio Commands
-* **Status:** Work in progress
-* **Version:** 2027.1
-
----
-
-## 🔌 Device Management Commands
-* **Status:** Work in progress
-* **Version:** 2027.1
-
----
-
-## 🎨 Assets
-* **Status:** Work in progress
-* **Version:** 2026.4
 
 ---
 
@@ -301,12 +278,6 @@ Compiling a NanoSDK app is simple:
 1. Hit the `Compile` button in the NanoCode top bar.
 2. Enter your desired name of the app file.
 3. Find your compiled app in **User Files**.
-
----
-
-## ⚡ Optimizations
-* **Status:** Work in progress
-* **Version:** 2026.4
 
 ---
 
