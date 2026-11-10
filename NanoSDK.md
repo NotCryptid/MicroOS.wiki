@@ -1,4 +1,4 @@
-# NanoSDK Documentation
+# NanoSDK Documentation - 2027.1+
 
 > [!Tip]
 > If you're using a Micro:bit and have access to a desktop computer you should check out the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=Cryptid.nanosdk-vscode) which bypasses all limitations of MicroOS.
