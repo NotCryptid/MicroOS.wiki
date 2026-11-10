@@ -69,7 +69,7 @@ Basic logic mostly revolves around the `IFB` and `LOP` systems.
 ### IFB spr [variable] [comparison type] [comparison value]
 * **Full Name:** If Bracket Sprite
 * **Description:** Similar to `IFB var` but checks sprite data: `psx`, `psy`, `psz`, `vsb`. Includes `tch` for touch detection. The syntax is parsed, but the runtime does not evaluate it yet (see Sprite Commands).
-* **Version:** 2027.1
+* **Version:** 2027.2
 
 ### IFB els
 * **Full Name:** If Bracket Else
